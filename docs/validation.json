@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-08",
+  "python": "3.10.21",
+  "environment": "Existing WSL Ubuntu antmaze environment",
+  "source_files": 75,
+  "production_files_unchanged": 42,
+  "test_files": 33,
+  "tests_run": 295,
+  "test_status": "OK",
+  "test_seconds": 54.842,
+  "smoke": {
+    "seed": 20003,
+    "size": 40,
+    "status": "goal_reached",
+    "steps": 219,
+    "path_length": 209.61377576494024,
+    "goal_distance": 0.0,
+    "known_grid_coverage": 0.900625,
+    "motion_rejections": 0
+  },
+  "original_project_unchanged": true,
+  "limitations": [
+    "No clean-environment install test",
+    "No new training or multi-map evaluation",
+    "No new videos or LaTeX report"
+  ],
+  "validation_phase": "Local source packaging before repository publication"
+}

@@ -1,0 +1,5 @@
+# Versions observed in the working WSL Python 3.10 environment.
+numpy==1.26.4
+scipy==1.15.3
+matplotlib==3.10.9
+Pillow==12.3.0

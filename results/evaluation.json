@@ -1,0 +1,3324 @@
+{
+  "schema_version": 1,
+  "kind": "paired_highlevel_viewpoint_policy_evaluation",
+  "manifest_sha256": "d33ff30d880bd5ee43ed5fc70ff3c239486717a4fd50a3b20d2ac85616ce6a22",
+  "checkpoint_sha256": {
+    "iql": "0097c70385b74dc086bde05123e5693c2059076ea8685038716a2a830c3f1094",
+    "bc": "e75de8dfb15f28aa18880dd4af714e515cf14de0ee143a5d2ff39a2a7a95f4b5"
+  },
+  "split": "test",
+  "seeds": [
+    20003,
+    20021,
+    20024,
+    20031,
+    20035,
+    20043,
+    20052,
+    20053,
+    20066,
+    20067,
+    20070,
+    20076,
+    20077,
+    20092,
+    20097
+  ],
+  "methods": [
+    "iql",
+    "bc",
+    "balanced",
+    "random"
+  ],
+  "protocol": {
+    "sensor_range": 12,
+    "sensor_rays": 32,
+    "detail_scan": false,
+    "complete_coverage": true,
+    "residual_cell_limit": 0,
+    "goal_tolerance": 1e-05,
+    "max_steps": 5000,
+    "candidate_shortlist": "nearest seed then geometric farthest-point; coordinate tie-break; no utility ranking",
+    "test_used_for_training": false
+  },
+  "episodes": [
+    {
+      "seed": 20003,
+      "size": 40,
+      "split": "test",
+      "behavior": "balanced",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.899375,
+      "path_length": 223.05951153332734,
+      "path_to_90_free_coverage": 99.15771584112521,
+      "goal_distance": 0.0,
+      "steps": 230,
+      "decisions": 16,
+      "options": 16,
+      "motion_rejections": 0,
+      "raw_return": 1278.8470246180889,
+      "seconds": 4.024912038999901,
+      "stage_counts": {
+        "0": 3,
+        "1": 24,
+        "2": 195,
+        "3": 8
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        24.0,
+        28.0
+      ],
+      "goal": [
+        2.0,
+        10.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 7625,
+        "current_position": 9,
+        "reachable_candidates": 1250,
+        "selected_route_checks": 16,
+        "zero_gain": 4626,
+        "unchanged_view": 9
+      }
+    },
+    {
+      "seed": 20003,
+      "size": 40,
+      "split": "test",
+      "behavior": "bc",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.900625,
+      "path_length": 350.15802536810486,
+      "path_to_90_free_coverage": 149.97541962152064,
+      "goal_distance": 0.0,
+      "steps": 357,
+      "decisions": 18,
+      "options": 18,
+      "motion_rejections": 0,
+      "raw_return": 1274.492099061611,
+      "seconds": 4.773703921999186,
+      "stage_counts": {
+        "0": 3,
+        "1": 24,
+        "2": 291,
+        "3": 39
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        24.0,
+        28.0
+      ],
+      "goal": [
+        2.0,
+        10.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 8598,
+        "current_position": 14,
+        "reachable_candidates": 1327,
+        "selected_route_checks": 18,
+        "zero_gain": 5395,
+        "unchanged_view": 8
+      }
+    },
+    {
+      "seed": 20003,
+      "size": 40,
+      "split": "test",
+      "behavior": "iql",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.900625,
+      "path_length": 261.6034064893162,
+      "path_to_90_free_coverage": 83.64114786632344,
+      "goal_distance": 0.0,
+      "steps": 266,
+      "decisions": 17,
+      "options": 17,
+      "motion_rejections": 0,
+      "raw_return": 1278.919829913973,
+      "seconds": 4.1386029129989765,
+      "stage_counts": {
+        "0": 3,
+        "1": 32,
+        "2": 188,
+        "3": 43
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        24.0,
+        28.0
+      ],
+      "goal": [
+        2.0,
+        10.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 8147,
+        "current_position": 10,
+        "reachable_candidates": 1396,
+        "selected_route_checks": 17,
+        "zero_gain": 4831,
+        "unchanged_view": 7
+      }
+    },
+    {
+      "seed": 20003,
+      "size": 40,
+      "split": "test",
+      "behavior": "random",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.901875,
+      "path_length": 646.2955010879602,
+      "path_to_90_free_coverage": 538.9976040566903,
+      "goal_distance": 0.0,
+      "steps": 664,
+      "decisions": 40,
+      "options": 40,
+      "motion_rejections": 0,
+      "raw_return": 1261.685225360844,
+      "seconds": 7.37647274200026,
+      "stage_counts": {
+        "0": 3,
+        "1": 3,
+        "2": 658,
+        "3": 0
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        24.0,
+        28.0
+      ],
+      "goal": [
+        2.0,
+        10.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 12680,
+        "current_position": 32,
+        "reachable_candidates": 2269,
+        "selected_route_checks": 40,
+        "zero_gain": 7344,
+        "unchanged_view": 38
+      }
+    },
+    {
+      "seed": 20031,
+      "size": 40,
+      "split": "test",
+      "behavior": "balanced",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9,
+      "path_length": 273.749150072393,
+      "path_to_90_free_coverage": 106.13166298424687,
+      "goal_distance": 0.0,
+      "steps": 284,
+      "decisions": 26,
+      "options": 26,
+      "motion_rejections": 0,
+      "raw_return": 1344.3125426799065,
+      "seconds": 4.939129994001632,
+      "stage_counts": {
+        "0": 3,
+        "1": 13,
+        "2": 226,
+        "3": 42
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        36.0,
+        3.0
+      ],
+      "goal": [
+        23.0,
+        24.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 10403,
+        "current_position": 19,
+        "reachable_candidates": 1707,
+        "selected_route_checks": 26,
+        "zero_gain": 7130,
+        "unchanged_view": 11
+      }
+    },
+    {
+      "seed": 20031,
+      "size": 40,
+      "split": "test",
+      "behavior": "bc",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.89875,
+      "path_length": 383.1491951029332,
+      "path_to_90_free_coverage": 135.99343044482654,
+      "goal_distance": 0.0,
+      "steps": 392,
+      "decisions": 25,
+      "options": 25,
+      "motion_rejections": 0,
+      "raw_return": 1336.842540433445,
+      "seconds": 5.100371327000175,
+      "stage_counts": {
+        "0": 3,
+        "1": 13,
+        "2": 341,
+        "3": 35
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        36.0,
+        3.0
+      ],
+      "goal": [
+        23.0,
+        24.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 8710,
+        "current_position": 18,
+        "reachable_candidates": 1564,
+        "selected_route_checks": 25,
+        "zero_gain": 5786,
+        "unchanged_view": 11
+      }
+    },
+    {
+      "seed": 20031,
+      "size": 40,
+      "split": "test",
+      "behavior": "iql",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.901875,
+      "path_length": 317.37800824981866,
+      "path_to_90_free_coverage": 139.87510132576665,
+      "goal_distance": 0.0,
+      "steps": 331,
+      "decisions": 37,
+      "options": 37,
+      "motion_rejections": 0,
+      "raw_return": 1345.1310997644434,
+      "seconds": 5.777990140999464,
+      "stage_counts": {
+        "0": 3,
+        "1": 13,
+        "2": 293,
+        "3": 22
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        36.0,
+        3.0
+      ],
+      "goal": [
+        23.0,
+        24.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 12067,
+        "current_position": 28,
+        "reachable_candidates": 2190,
+        "selected_route_checks": 37,
+        "zero_gain": 7847,
+        "unchanged_view": 17
+      }
+    },
+    {
+      "seed": 20031,
+      "size": 40,
+      "split": "test",
+      "behavior": "random",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.901875,
+      "path_length": 712.5080017966434,
+      "path_to_90_free_coverage": 522.9445814204394,
+      "goal_distance": 0.0,
+      "steps": 729,
+      "decisions": 38,
+      "options": 38,
+      "motion_rejections": 0,
+      "raw_return": 1325.374600225832,
+      "seconds": 6.142004201999953,
+      "stage_counts": {
+        "0": 3,
+        "1": 13,
+        "2": 713,
+        "3": 0
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        36.0,
+        3.0
+      ],
+      "goal": [
+        23.0,
+        24.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 8022,
+        "current_position": 30,
+        "reachable_candidates": 1168,
+        "selected_route_checks": 38,
+        "zero_gain": 5822,
+        "unchanged_view": 13
+      }
+    },
+    {
+      "seed": 20052,
+      "size": 40,
+      "split": "test",
+      "behavior": "balanced",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.901875,
+      "path_length": 482.36936145959976,
+      "path_to_90_free_coverage": 265.85402036189475,
+      "goal_distance": 0.0,
+      "steps": 496,
+      "decisions": 27,
+      "options": 27,
+      "motion_rejections": 0,
+      "raw_return": 1286.8815322357252,
+      "seconds": 5.80745350199868,
+      "stage_counts": {
+        "0": 3,
+        "1": 12,
+        "2": 450,
+        "3": 31
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        15.0,
+        15.0
+      ],
+      "goal": [
+        37.0,
+        4.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 9457,
+        "reachable_candidates": 1459,
+        "selected_route_checks": 27,
+        "zero_gain": 6530,
+        "current_position": 20,
+        "unchanged_view": 19
+      }
+    },
+    {
+      "seed": 20052,
+      "size": 40,
+      "split": "test",
+      "behavior": "bc",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.90125,
+      "path_length": 476.21805601378065,
+      "path_to_90_free_coverage": 265.85402036189475,
+      "goal_distance": 0.0,
+      "steps": 491,
+      "decisions": 28,
+      "options": 28,
+      "motion_rejections": 0,
+      "raw_return": 1286.1890975180106,
+      "seconds": 6.119929360000242,
+      "stage_counts": {
+        "0": 3,
+        "1": 12,
+        "2": 476,
+        "3": 0
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        15.0,
+        15.0
+      ],
+      "goal": [
+        37.0,
+        4.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 9847,
+        "reachable_candidates": 1470,
+        "selected_route_checks": 28,
+        "zero_gain": 6916,
+        "current_position": 20,
+        "unchanged_view": 18
+      }
+    },
+    {
+      "seed": 20052,
+      "size": 40,
+      "split": "test",
+      "behavior": "iql",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.90125,
+      "path_length": 325.8883902418794,
+      "path_to_90_free_coverage": 240.85210008323546,
+      "goal_distance": 0.0,
+      "steps": 334,
+      "decisions": 28,
+      "options": 28,
+      "motion_rejections": 0,
+      "raw_return": 1293.705580889807,
+      "seconds": 4.259212912998919,
+      "stage_counts": {
+        "0": 3,
+        "1": 12,
+        "2": 319,
+        "3": 0
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        15.0,
+        15.0
+      ],
+      "goal": [
+        37.0,
+        4.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 8498,
+        "reachable_candidates": 1309,
+        "selected_route_checks": 28,
+        "zero_gain": 5940,
+        "current_position": 20,
+        "unchanged_view": 8,
+        "astar_unreachable": 1
+      }
+    },
+    {
+      "seed": 20052,
+      "size": 40,
+      "split": "test",
+      "behavior": "random",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.90125,
+      "path_length": 993.1291539516965,
+      "path_to_90_free_coverage": 761.0707907440408,
+      "goal_distance": 0.0,
+      "steps": 1023,
+      "decisions": 53,
+      "options": 53,
+      "motion_rejections": 0,
+      "raw_return": 1260.3435429204276,
+      "seconds": 9.067688072000237,
+      "stage_counts": {
+        "0": 3,
+        "1": 5,
+        "2": 954,
+        "3": 61
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        15.0,
+        15.0
+      ],
+      "goal": [
+        37.0,
+        4.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 12171,
+        "reachable_candidates": 1735,
+        "selected_route_checks": 53,
+        "current_position": 37,
+        "zero_gain": 8433,
+        "unchanged_view": 16,
+        "astar_unreachable": 1
+      }
+    },
+    {
+      "seed": 20067,
+      "size": 40,
+      "split": "test",
+      "behavior": "balanced",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.899375,
+      "path_length": 329.9894239631544,
+      "path_to_90_free_coverage": 134.7283630559554,
+      "goal_distance": 0.0,
+      "steps": 342,
+      "decisions": 24,
+      "options": 24,
+      "motion_rejections": 0,
+      "raw_return": 1349.5005292078504,
+      "seconds": 4.471024718999615,
+      "stage_counts": {
+        "0": 3,
+        "1": 23,
+        "2": 316,
+        "3": 0
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        23.0,
+        9.0
+      ],
+      "goal": [
+        11.0,
+        37.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 8124,
+        "reachable_candidates": 1352,
+        "selected_route_checks": 24,
+        "zero_gain": 5210,
+        "current_position": 17,
+        "unchanged_view": 15
+      }
+    },
+    {
+      "seed": 20067,
+      "size": 40,
+      "split": "test",
+      "behavior": "bc",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.90125,
+      "path_length": 452.47134905190364,
+      "path_to_90_free_coverage": 188.88226504900007,
+      "goal_distance": 0.0,
+      "steps": 467,
+      "decisions": 32,
+      "options": 32,
+      "motion_rejections": 0,
+      "raw_return": 1346.376432930491,
+      "seconds": 6.05989379499988,
+      "stage_counts": {
+        "0": 3,
+        "1": 23,
+        "2": 401,
+        "3": 40
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        23.0,
+        9.0
+      ],
+      "goal": [
+        11.0,
+        37.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 11368,
+        "reachable_candidates": 1728,
+        "selected_route_checks": 32,
+        "zero_gain": 7797,
+        "current_position": 27,
+        "unchanged_view": 6
+      }
+    },
+    {
+      "seed": 20067,
+      "size": 40,
+      "split": "test",
+      "behavior": "iql",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.90125,
+      "path_length": 365.9309663065445,
+      "path_to_90_free_coverage": 138.89193589838726,
+      "goal_distance": 0.0,
+      "steps": 382,
+      "decisions": 33,
+      "options": 33,
+      "motion_rejections": 0,
+      "raw_return": 1350.703452149409,
+      "seconds": 5.811099234999347,
+      "stage_counts": {
+        "0": 3,
+        "1": 23,
+        "2": 319,
+        "3": 37
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        23.0,
+        9.0
+      ],
+      "goal": [
+        11.0,
+        37.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 11848,
+        "reachable_candidates": 1972,
+        "selected_route_checks": 33,
+        "zero_gain": 7510,
+        "current_position": 21,
+        "unchanged_view": 30
+      }
+    },
+    {
+      "seed": 20067,
+      "size": 40,
+      "split": "test",
+      "behavior": "random",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9025,
+      "path_length": 1066.360239385588,
+      "path_to_90_free_coverage": 927.0466914616014,
+      "goal_distance": 0.0,
+      "steps": 1094,
+      "decisions": 49,
+      "options": 49,
+      "motion_rejections": 0,
+      "raw_return": 1317.681988772098,
+      "seconds": 8.821056717999454,
+      "stage_counts": {
+        "0": 3,
+        "1": 4,
+        "2": 1064,
+        "3": 23
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        23.0,
+        9.0
+      ],
+      "goal": [
+        11.0,
+        37.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 10580,
+        "reachable_candidates": 1475,
+        "selected_route_checks": 49,
+        "current_position": 35,
+        "zero_gain": 7442,
+        "unchanged_view": 14
+      }
+    },
+    {
+      "seed": 20077,
+      "size": 40,
+      "split": "test",
+      "behavior": "balanced",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9025,
+      "path_length": 483.74004371683776,
+      "path_to_90_free_coverage": 196.30407369330038,
+      "goal_distance": 0.0,
+      "steps": 493,
+      "decisions": 23,
+      "options": 23,
+      "motion_rejections": 0,
+      "raw_return": 1290.8129980515712,
+      "seconds": 5.512069395999788,
+      "stage_counts": {
+        "0": 3,
+        "1": 33,
+        "2": 435,
+        "3": 22
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        32.0,
+        28.0
+      ],
+      "goal": [
+        3.0,
+        36.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 7832,
+        "current_position": 14,
+        "reachable_candidates": 1484,
+        "selected_route_checks": 23,
+        "zero_gain": 4727,
+        "unchanged_view": 9
+      }
+    },
+    {
+      "seed": 20077,
+      "size": 40,
+      "split": "test",
+      "behavior": "bc",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.90125,
+      "path_length": 579.2105222686897,
+      "path_to_90_free_coverage": 196.30407369330038,
+      "goal_distance": 0.0,
+      "steps": 589,
+      "decisions": 24,
+      "options": 24,
+      "motion_rejections": 0,
+      "raw_return": 1284.0394742831575,
+      "seconds": 6.776599273000102,
+      "stage_counts": {
+        "0": 3,
+        "1": 33,
+        "2": 515,
+        "3": 38
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        32.0,
+        28.0
+      ],
+      "goal": [
+        3.0,
+        36.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 9341,
+        "current_position": 13,
+        "reachable_candidates": 1572,
+        "selected_route_checks": 24,
+        "zero_gain": 6098,
+        "unchanged_view": 14
+      }
+    },
+    {
+      "seed": 20077,
+      "size": 40,
+      "split": "test",
+      "behavior": "iql",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.900625,
+      "path_length": 356.92546589883085,
+      "path_to_90_free_coverage": 178.09521040398892,
+      "goal_distance": 0.0,
+      "steps": 368,
+      "decisions": 23,
+      "options": 23,
+      "motion_rejections": 0,
+      "raw_return": 1294.1537269802777,
+      "seconds": 5.0086455489999935,
+      "stage_counts": {
+        "0": 3,
+        "1": 39,
+        "2": 302,
+        "3": 24
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        32.0,
+        28.0
+      ],
+      "goal": [
+        3.0,
+        36.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 8803,
+        "current_position": 19,
+        "reachable_candidates": 1440,
+        "selected_route_checks": 23,
+        "zero_gain": 5557,
+        "unchanged_view": 15
+      }
+    },
+    {
+      "seed": 20077,
+      "size": 40,
+      "split": "test",
+      "behavior": "random",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.901875,
+      "path_length": 961.5592006154915,
+      "path_to_90_free_coverage": 697.1663710443304,
+      "goal_distance": 0.0,
+      "steps": 977,
+      "decisions": 48,
+      "options": 48,
+      "motion_rejections": 0,
+      "raw_return": 1265.922040873766,
+      "seconds": 9.745882685001561,
+      "stage_counts": {
+        "0": 3,
+        "1": 6,
+        "2": 936,
+        "3": 32
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        32.0,
+        28.0
+      ],
+      "goal": [
+        3.0,
+        36.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 15150,
+        "current_position": 22,
+        "reachable_candidates": 2122,
+        "selected_route_checks": 48,
+        "zero_gain": 10814,
+        "unchanged_view": 40
+      }
+    },
+    {
+      "seed": 20021,
+      "size": 60,
+      "split": "test",
+      "behavior": "balanced",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9327777777777778,
+      "path_length": 981.8322444894025,
+      "path_to_90_free_coverage": 455.96000888824824,
+      "goal_distance": 0.0,
+      "steps": 1007,
+      "decisions": 51,
+      "options": 51,
+      "motion_rejections": 0,
+      "raw_return": 3205.908388549634,
+      "seconds": 22.45666398799949,
+      "stage_counts": {
+        "0": 3,
+        "1": 27,
+        "2": 888,
+        "3": 89
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        34.0,
+        9.0
+      ],
+      "goal": [
+        6.0,
+        34.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 41730,
+        "reachable_candidates": 5404,
+        "selected_route_checks": 51,
+        "zero_gain": 30226,
+        "current_position": 36,
+        "unchanged_view": 52
+      }
+    },
+    {
+      "seed": 20021,
+      "size": 60,
+      "split": "test",
+      "behavior": "bc",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9322222222222222,
+      "path_length": 812.4630751704392,
+      "path_to_90_free_coverage": 519.2522963462022,
+      "goal_distance": 0.0,
+      "steps": 834,
+      "decisions": 48,
+      "options": 48,
+      "motion_rejections": 0,
+      "raw_return": 3212.3768468279372,
+      "seconds": 19.280378331000975,
+      "stage_counts": {
+        "0": 3,
+        "1": 11,
+        "2": 820,
+        "3": 0
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        34.0,
+        9.0
+      ],
+      "goal": [
+        6.0,
+        34.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 39066,
+        "reachable_candidates": 4855,
+        "selected_route_checks": 48,
+        "current_position": 34,
+        "zero_gain": 29182,
+        "unchanged_view": 59
+      }
+    },
+    {
+      "seed": 20021,
+      "size": 60,
+      "split": "test",
+      "behavior": "iql",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9311111111111111,
+      "path_length": 1068.2581129401194,
+      "path_to_90_free_coverage": 620.5449933215303,
+      "goal_distance": 0.0,
+      "steps": 1089,
+      "decisions": 52,
+      "options": 52,
+      "motion_rejections": 0,
+      "raw_return": 3195.587095138609,
+      "seconds": 27.891298597998684,
+      "stage_counts": {
+        "0": 3,
+        "1": 12,
+        "2": 993,
+        "3": 81
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        34.0,
+        9.0
+      ],
+      "goal": [
+        6.0,
+        34.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 46682,
+        "reachable_candidates": 7262,
+        "selected_route_checks": 52,
+        "current_position": 31,
+        "zero_gain": 30951,
+        "unchanged_view": 55
+      }
+    },
+    {
+      "seed": 20021,
+      "size": 60,
+      "split": "test",
+      "behavior": "random",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9336111111111111,
+      "path_length": 2696.3870130117184,
+      "path_to_90_free_coverage": 2204.030629332749,
+      "goal_distance": 0.0,
+      "steps": 2743,
+      "decisions": 99,
+      "options": 99,
+      "motion_rejections": 0,
+      "raw_return": 3123.1806513506317,
+      "seconds": 28.21891538899945,
+      "stage_counts": {
+        "0": 3,
+        "1": 18,
+        "2": 2722,
+        "3": 0
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        34.0,
+        9.0
+      ],
+      "goal": [
+        6.0,
+        34.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 50489,
+        "reachable_candidates": 4839,
+        "selected_route_checks": 99,
+        "current_position": 61,
+        "zero_gain": 39769,
+        "unchanged_view": 75
+      }
+    },
+    {
+      "seed": 20035,
+      "size": 60,
+      "split": "test",
+      "behavior": "balanced",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9322222222222222,
+      "path_length": 988.8471449494357,
+      "path_to_90_free_coverage": 403.83879103455075,
+      "goal_distance": 0.0,
+      "steps": 1010,
+      "decisions": 47,
+      "options": 47,
+      "motion_rejections": 0,
+      "raw_return": 3191.557643717507,
+      "seconds": 23.37572849999924,
+      "stage_counts": {
+        "0": 3,
+        "1": 17,
+        "2": 882,
+        "3": 108
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        32.0,
+        19.0
+      ],
+      "goal": [
+        56.0,
+        56.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 46564,
+        "current_position": 34,
+        "reachable_candidates": 5531,
+        "selected_route_checks": 47,
+        "zero_gain": 33456,
+        "unchanged_view": 18
+      }
+    },
+    {
+      "seed": 20035,
+      "size": 60,
+      "split": "test",
+      "behavior": "bc",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9333333333333333,
+      "path_length": 1127.6219134603587,
+      "path_to_90_free_coverage": 633.0502232960458,
+      "goal_distance": 0.0,
+      "steps": 1145,
+      "decisions": 43,
+      "options": 43,
+      "motion_rejections": 0,
+      "raw_return": 3188.618905334545,
+      "seconds": 20.302013687,
+      "stage_counts": {
+        "0": 3,
+        "1": 17,
+        "2": 1026,
+        "3": 99
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        32.0,
+        19.0
+      ],
+      "goal": [
+        56.0,
+        56.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 40353,
+        "current_position": 29,
+        "reachable_candidates": 4159,
+        "selected_route_checks": 43,
+        "zero_gain": 30169,
+        "unchanged_view": 17
+      }
+    },
+    {
+      "seed": 20035,
+      "size": 60,
+      "split": "test",
+      "behavior": "iql",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9333333333333333,
+      "path_length": 1030.1544828183153,
+      "path_to_90_free_coverage": 442.0802009879818,
+      "goal_distance": 0.0,
+      "steps": 1054,
+      "decisions": 54,
+      "options": 54,
+      "motion_rejections": 0,
+      "raw_return": 3193.4922765539873,
+      "seconds": 31.89536823799972,
+      "stage_counts": {
+        "0": 3,
+        "1": 17,
+        "2": 935,
+        "3": 99
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        32.0,
+        19.0
+      ],
+      "goal": [
+        56.0,
+        56.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 46305,
+        "current_position": 38,
+        "reachable_candidates": 7617,
+        "selected_route_checks": 54,
+        "zero_gain": 27141,
+        "unchanged_view": 24
+      }
+    },
+    {
+      "seed": 20035,
+      "size": 60,
+      "split": "test",
+      "behavior": "random",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9338888888888889,
+      "path_length": 1760.8442816415568,
+      "path_to_90_free_coverage": 1616.1995042827998,
+      "goal_distance": 0.0,
+      "steps": 1792,
+      "decisions": 82,
+      "options": 82,
+      "motion_rejections": 0,
+      "raw_return": 3158.9577874351285,
+      "seconds": 19.502580881999165,
+      "stage_counts": {
+        "0": 3,
+        "1": 14,
+        "2": 1775,
+        "3": 0
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        32.0,
+        19.0
+      ],
+      "goal": [
+        56.0,
+        56.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 46444,
+        "current_position": 60,
+        "reachable_candidates": 4196,
+        "selected_route_checks": 82,
+        "zero_gain": 36889,
+        "unchanged_view": 31
+      }
+    },
+    {
+      "seed": 20053,
+      "size": 60,
+      "split": "test",
+      "behavior": "balanced",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9313888888888889,
+      "path_length": 903.3097250107443,
+      "path_to_90_free_coverage": 447.89258240379036,
+      "goal_distance": 0.0,
+      "steps": 927,
+      "decisions": 51,
+      "options": 51,
+      "motion_rejections": 0,
+      "raw_return": 3221.834514433888,
+      "seconds": 25.20531357299842,
+      "stage_counts": {
+        "0": 3,
+        "1": 32,
+        "2": 839,
+        "3": 53
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        29.0,
+        37.0
+      ],
+      "goal": [
+        5.0,
+        6.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 44702,
+        "reachable_candidates": 7011,
+        "selected_route_checks": 51,
+        "zero_gain": 30183,
+        "current_position": 37,
+        "unchanged_view": 30
+      }
+    },
+    {
+      "seed": 20053,
+      "size": 60,
+      "split": "test",
+      "behavior": "bc",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9330555555555555,
+      "path_length": 962.7909732863911,
+      "path_to_90_free_coverage": 412.3343319813226,
+      "goal_distance": 0.0,
+      "steps": 990,
+      "decisions": 55,
+      "options": 55,
+      "motion_rejections": 0,
+      "raw_return": 3224.8604520713557,
+      "seconds": 27.268792937999024,
+      "stage_counts": {
+        "0": 3,
+        "1": 32,
+        "2": 904,
+        "3": 51
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        29.0,
+        37.0
+      ],
+      "goal": [
+        5.0,
+        6.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 52371,
+        "reachable_candidates": 7014,
+        "selected_route_checks": 55,
+        "zero_gain": 37969,
+        "current_position": 39,
+        "unchanged_view": 53
+      }
+    },
+    {
+      "seed": 20053,
+      "size": 60,
+      "split": "test",
+      "behavior": "iql",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9311111111111111,
+      "path_length": 971.897446252588,
+      "path_to_90_free_coverage": 424.89083452103324,
+      "goal_distance": 0.0,
+      "steps": 994,
+      "decisions": 55,
+      "options": 55,
+      "motion_rejections": 0,
+      "raw_return": 3217.4051284141615,
+      "seconds": 27.3923288950009,
+      "stage_counts": {
+        "0": 3,
+        "1": 32,
+        "2": 904,
+        "3": 55
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        29.0,
+        37.0
+      ],
+      "goal": [
+        5.0,
+        6.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 50747,
+        "reachable_candidates": 7226,
+        "selected_route_checks": 55,
+        "zero_gain": 35399,
+        "current_position": 34,
+        "unchanged_view": 67
+      }
+    },
+    {
+      "seed": 20053,
+      "size": 60,
+      "split": "test",
+      "behavior": "random",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9330555555555555,
+      "path_length": 2741.4335686672384,
+      "path_to_90_free_coverage": 2162.702823925845,
+      "goal_distance": 0.0,
+      "steps": 2799,
+      "decisions": 104,
+      "options": 104,
+      "motion_rejections": 0,
+      "raw_return": 3135.928323508746,
+      "seconds": 34.538386487000025,
+      "stage_counts": {
+        "0": 3,
+        "1": 6,
+        "2": 2767,
+        "3": 23
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        29.0,
+        37.0
+      ],
+      "goal": [
+        5.0,
+        6.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 65392,
+        "reachable_candidates": 6920,
+        "selected_route_checks": 104,
+        "zero_gain": 49777,
+        "current_position": 75,
+        "unchanged_view": 76
+      }
+    },
+    {
+      "seed": 20070,
+      "size": 60,
+      "split": "test",
+      "behavior": "balanced",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9333333333333333,
+      "path_length": 856.4366539585882,
+      "path_to_90_free_coverage": 360.41046084248507,
+      "goal_distance": 0.0,
+      "steps": 875,
+      "decisions": 48,
+      "options": 48,
+      "motion_rejections": 0,
+      "raw_return": 3233.178167825917,
+      "seconds": 25.502720172999034,
+      "stage_counts": {
+        "0": 3,
+        "1": 8,
+        "2": 793,
+        "3": 71
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        25.0,
+        55.0
+      ],
+      "goal": [
+        54.0,
+        3.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 45180,
+        "reachable_candidates": 5994,
+        "selected_route_checks": 48,
+        "current_position": 30,
+        "zero_gain": 31874,
+        "unchanged_view": 41
+      }
+    },
+    {
+      "seed": 20070,
+      "size": 60,
+      "split": "test",
+      "behavior": "bc",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9322222222222222,
+      "path_length": 1040.5030279586692,
+      "path_to_90_free_coverage": 483.97252613193143,
+      "goal_distance": 0.0,
+      "steps": 1059,
+      "decisions": 43,
+      "options": 43,
+      "motion_rejections": 0,
+      "raw_return": 3219.9748492713834,
+      "seconds": 24.868619304001186,
+      "stage_counts": {
+        "0": 3,
+        "1": 8,
+        "2": 981,
+        "3": 67
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        25.0,
+        55.0
+      ],
+      "goal": [
+        54.0,
+        3.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 40138,
+        "reachable_candidates": 5433,
+        "selected_route_checks": 43,
+        "current_position": 22,
+        "zero_gain": 27172,
+        "unchanged_view": 38
+      }
+    },
+    {
+      "seed": 20070,
+      "size": 60,
+      "split": "test",
+      "behavior": "iql",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9330555555555555,
+      "path_length": 964.7810422341112,
+      "path_to_90_free_coverage": 374.5443370745251,
+      "goal_distance": 0.0,
+      "steps": 983,
+      "decisions": 53,
+      "options": 53,
+      "motion_rejections": 0,
+      "raw_return": 3226.760948640268,
+      "seconds": 30.167473043000427,
+      "stage_counts": {
+        "0": 3,
+        "1": 11,
+        "2": 935,
+        "3": 34
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        25.0,
+        55.0
+      ],
+      "goal": [
+        54.0,
+        3.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 51263,
+        "reachable_candidates": 7264,
+        "selected_route_checks": 53,
+        "current_position": 27,
+        "zero_gain": 35198,
+        "unchanged_view": 50
+      }
+    },
+    {
+      "seed": 20070,
+      "size": 60,
+      "split": "test",
+      "behavior": "random",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9341666666666667,
+      "path_length": 2716.259934426217,
+      "path_to_90_free_coverage": 2023.6247012034687,
+      "goal_distance": 0.0,
+      "steps": 2760,
+      "decisions": 88,
+      "options": 88,
+      "motion_rejections": 0,
+      "raw_return": 3143.187005591339,
+      "seconds": 33.78496653500042,
+      "stage_counts": {
+        "0": 3,
+        "1": 15,
+        "2": 2740,
+        "3": 2
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        25.0,
+        55.0
+      ],
+      "goal": [
+        54.0,
+        3.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 40379,
+        "reachable_candidates": 4975,
+        "selected_route_checks": 88,
+        "zero_gain": 29702,
+        "current_position": 61,
+        "unchanged_view": 48
+      }
+    },
+    {
+      "seed": 20092,
+      "size": 60,
+      "split": "test",
+      "behavior": "balanced",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9322222222222222,
+      "path_length": 980.478857726067,
+      "path_to_90_free_coverage": 521.37156058145,
+      "goal_distance": 0.0,
+      "steps": 1003,
+      "decisions": 55,
+      "options": 55,
+      "motion_rejections": 0,
+      "raw_return": 3218.9760579321382,
+      "seconds": 26.106966496001405,
+      "stage_counts": {
+        "0": 3,
+        "1": 16,
+        "2": 942,
+        "3": 42
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        46.0,
+        2.0
+      ],
+      "goal": [
+        2.0,
+        55.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 44149,
+        "reachable_candidates": 6112,
+        "selected_route_checks": 55,
+        "zero_gain": 31874,
+        "unchanged_view": 19,
+        "current_position": 41
+      }
+    },
+    {
+      "seed": 20092,
+      "size": 60,
+      "split": "test",
+      "behavior": "bc",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9308333333333333,
+      "path_length": 1167.6888406972114,
+      "path_to_90_free_coverage": 519.262400604676,
+      "goal_distance": 0.0,
+      "steps": 1193,
+      "decisions": 58,
+      "options": 58,
+      "motion_rejections": 0,
+      "raw_return": 3204.615558909624,
+      "seconds": 30.36738639900068,
+      "stage_counts": {
+        "0": 3,
+        "1": 16,
+        "2": 1094,
+        "3": 80
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        46.0,
+        2.0
+      ],
+      "goal": [
+        2.0,
+        55.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 46297,
+        "reachable_candidates": 6744,
+        "selected_route_checks": 58,
+        "zero_gain": 32746,
+        "unchanged_view": 43,
+        "current_position": 41
+      }
+    },
+    {
+      "seed": 20092,
+      "size": 60,
+      "split": "test",
+      "behavior": "iql",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9330555555555555,
+      "path_length": 1158.210144425281,
+      "path_to_90_free_coverage": 540.8475761605703,
+      "goal_distance": 0.0,
+      "steps": 1183,
+      "decisions": 71,
+      "options": 71,
+      "motion_rejections": 0,
+      "raw_return": 3213.0894936455365,
+      "seconds": 37.688347789000545,
+      "stage_counts": {
+        "0": 3,
+        "1": 16,
+        "2": 1099,
+        "3": 65
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        46.0,
+        2.0
+      ],
+      "goal": [
+        2.0,
+        55.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 61100,
+        "reachable_candidates": 9202,
+        "selected_route_checks": 71,
+        "zero_gain": 42988,
+        "unchanged_view": 103,
+        "current_position": 53
+      }
+    },
+    {
+      "seed": 20092,
+      "size": 60,
+      "split": "test",
+      "behavior": "random",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9327777777777778,
+      "path_length": 2652.7559096669365,
+      "path_to_90_free_coverage": 1723.808275536137,
+      "goal_distance": 0.0,
+      "steps": 2696,
+      "decisions": 101,
+      "options": 101,
+      "motion_rejections": 0,
+      "raw_return": 3137.3622069298176,
+      "seconds": 29.65538328399998,
+      "stage_counts": {
+        "0": 3,
+        "1": 10,
+        "2": 2655,
+        "3": 28
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        46.0,
+        2.0
+      ],
+      "goal": [
+        2.0,
+        55.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 54053,
+        "reachable_candidates": 4027,
+        "selected_route_checks": 101,
+        "current_position": 63,
+        "zero_gain": 46056,
+        "unchanged_view": 52
+      }
+    },
+    {
+      "seed": 20024,
+      "size": 80,
+      "split": "test",
+      "behavior": "balanced",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9496875,
+      "path_length": 1977.4319452370914,
+      "path_to_90_free_coverage": 1175.9128615475659,
+      "goal_distance": 0.0,
+      "steps": 2026,
+      "decisions": 133,
+      "options": 133,
+      "motion_rejections": 0,
+      "raw_return": 5827.128404205566,
+      "seconds": 154.2985274120001,
+      "stage_counts": {
+        "0": 3,
+        "1": 8,
+        "2": 1903,
+        "3": 112
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        73.0,
+        64.0
+      ],
+      "goal": [
+        15.0,
+        22.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 184679,
+        "current_position": 102,
+        "reachable_candidates": 25451,
+        "selected_route_checks": 133,
+        "zero_gain": 134501,
+        "unchanged_view": 95
+      }
+    },
+    {
+      "seed": 20024,
+      "size": 80,
+      "split": "test",
+      "behavior": "bc",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.94859375,
+      "path_length": 2189.8544771925644,
+      "path_to_90_free_coverage": 1179.2394024215691,
+      "goal_distance": 0.0,
+      "steps": 2243,
+      "decisions": 142,
+      "options": 142,
+      "motion_rejections": 0,
+      "raw_return": 5809.50727764247,
+      "seconds": 180.65035791000082,
+      "stage_counts": {
+        "0": 3,
+        "1": 8,
+        "2": 2196,
+        "3": 36
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        73.0,
+        64.0
+      ],
+      "goal": [
+        15.0,
+        22.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 217882,
+        "current_position": 113,
+        "reachable_candidates": 30551,
+        "selected_route_checks": 142,
+        "zero_gain": 157865,
+        "unchanged_view": 108
+      }
+    },
+    {
+      "seed": 20024,
+      "size": 80,
+      "split": "test",
+      "behavior": "iql",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9484375,
+      "path_length": 2205.1111439269293,
+      "path_to_90_free_coverage": 1029.3543500410137,
+      "goal_distance": 0.0,
+      "steps": 2260,
+      "decisions": 129,
+      "options": 129,
+      "motion_rejections": 0,
+      "raw_return": 5807.74444435721,
+      "seconds": 137.7716175179994,
+      "stage_counts": {
+        "0": 3,
+        "1": 8,
+        "2": 2234,
+        "3": 15
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        73.0,
+        64.0
+      ],
+      "goal": [
+        15.0,
+        22.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 183469,
+        "current_position": 94,
+        "reachable_candidates": 23765,
+        "selected_route_checks": 129,
+        "zero_gain": 137378,
+        "unchanged_view": 158
+      }
+    },
+    {
+      "seed": 20024,
+      "size": 80,
+      "split": "test",
+      "behavior": "random",
+      "status": "step_limit",
+      "goal_reached": false,
+      "task_success_95": false,
+      "task_success_99": false,
+      "reachable_free_coverage": 0.7165876777251184,
+      "known_grid_coverage": 0.67265625,
+      "path_length": 4941.321572927608,
+      "path_to_90_free_coverage": null,
+      "goal_distance": 42.520882760123946,
+      "steps": 5000,
+      "decisions": 127,
+      "options": 126,
+      "motion_rejections": 0,
+      "raw_return": 3895.9339256140447,
+      "seconds": 64.33153377799863,
+      "stage_counts": {
+        "0": 3,
+        "1": 6,
+        "2": 4991,
+        "3": 0
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        73.0,
+        64.0
+      ],
+      "goal": [
+        15.0,
+        22.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 75720,
+        "current_position": 81,
+        "reachable_candidates": 6953,
+        "selected_route_checks": 127,
+        "zero_gain": 60720,
+        "unchanged_view": 161,
+        "astar_unreachable": 5
+      }
+    },
+    {
+      "seed": 20043,
+      "size": 80,
+      "split": "test",
+      "behavior": "balanced",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.94875,
+      "path_length": 1828.2637572476965,
+      "path_to_90_free_coverage": 932.1549786712374,
+      "goal_distance": 0.0,
+      "steps": 1867,
+      "decisions": 106,
+      "options": 106,
+      "motion_rejections": 0,
+      "raw_return": 5832.5868135422625,
+      "seconds": 133.80695608000133,
+      "stage_counts": {
+        "0": 3,
+        "1": 27,
+        "2": 1749,
+        "3": 88
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        10.0,
+        47.0
+      ],
+      "goal": [
+        57.0,
+        23.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 164866,
+        "reachable_candidates": 23168,
+        "selected_route_checks": 106,
+        "current_position": 67,
+        "zero_gain": 117477,
+        "unchanged_view": 150
+      }
+    },
+    {
+      "seed": 20043,
+      "size": 80,
+      "split": "test",
+      "behavior": "bc",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9484375,
+      "path_length": 1985.97160841594,
+      "path_to_90_free_coverage": 995.0998639467514,
+      "goal_distance": 0.0,
+      "steps": 2033,
+      "decisions": 94,
+      "options": 94,
+      "motion_rejections": 0,
+      "raw_return": 5822.701420980729,
+      "seconds": 101.09476635099963,
+      "stage_counts": {
+        "0": 3,
+        "1": 27,
+        "2": 1954,
+        "3": 49
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        10.0,
+        47.0
+      ],
+      "goal": [
+        57.0,
+        23.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 147163,
+        "reachable_candidates": 19846,
+        "selected_route_checks": 94,
+        "current_position": 64,
+        "zero_gain": 104307,
+        "unchanged_view": 110
+      }
+    },
+    {
+      "seed": 20043,
+      "size": 80,
+      "split": "test",
+      "behavior": "iql",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9484375,
+      "path_length": 1810.8371451001315,
+      "path_to_90_free_coverage": 935.6467839473862,
+      "goal_distance": 0.0,
+      "steps": 1853,
+      "decisions": 101,
+      "options": 101,
+      "motion_rejections": 0,
+      "raw_return": 5831.458144085128,
+      "seconds": 110.40248140800031,
+      "stage_counts": {
+        "0": 3,
+        "1": 27,
+        "2": 1773,
+        "3": 50
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        10.0,
+        47.0
+      ],
+      "goal": [
+        57.0,
+        23.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 139502,
+        "reachable_candidates": 21259,
+        "selected_route_checks": 101,
+        "current_position": 68,
+        "zero_gain": 93231,
+        "unchanged_view": 189
+      }
+    },
+    {
+      "seed": 20043,
+      "size": 80,
+      "split": "test",
+      "behavior": "random",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.94921875,
+      "path_length": 4804.022558399424,
+      "path_to_90_free_coverage": 4460.054350622514,
+      "goal_distance": 0.0,
+      "steps": 4881,
+      "decisions": 175,
+      "options": 175,
+      "motion_rejections": 0,
+      "raw_return": 5686.798875714816,
+      "seconds": 57.542962004999936,
+      "stage_counts": {
+        "0": 3,
+        "1": 14,
+        "2": 4847,
+        "3": 17
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        10.0,
+        47.0
+      ],
+      "goal": [
+        57.0,
+        23.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 130869,
+        "reachable_candidates": 9210,
+        "selected_route_checks": 175,
+        "zero_gain": 110886,
+        "unchanged_view": 167,
+        "current_position": 99
+      }
+    },
+    {
+      "seed": 20066,
+      "size": 80,
+      "split": "test",
+      "behavior": "balanced",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.94890625,
+      "path_length": 2081.079880955914,
+      "path_to_90_free_coverage": 1150.8334504026675,
+      "goal_distance": 0.0,
+      "steps": 2128,
+      "decisions": 128,
+      "options": 128,
+      "motion_rejections": 0,
+      "raw_return": 5845.946007301824,
+      "seconds": 149.45231313899967,
+      "stage_counts": {
+        "0": 3,
+        "1": 5,
+        "2": 2033,
+        "3": 87
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        22.0,
+        22.0
+      ],
+      "goal": [
+        66.0,
+        71.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 214561,
+        "current_position": 84,
+        "reachable_candidates": 26505,
+        "selected_route_checks": 128,
+        "zero_gain": 161621,
+        "unchanged_view": 220
+      }
+    },
+    {
+      "seed": 20066,
+      "size": 80,
+      "split": "test",
+      "behavior": "bc",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9484375,
+      "path_length": 2463.732512648964,
+      "path_to_90_free_coverage": 1641.2449006028785,
+      "goal_distance": 0.0,
+      "steps": 2509,
+      "decisions": 87,
+      "options": 87,
+      "motion_rejections": 0,
+      "raw_return": 5823.813376187538,
+      "seconds": 92.88474991899966,
+      "stage_counts": {
+        "0": 3,
+        "1": 5,
+        "2": 2437,
+        "3": 64
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        22.0,
+        22.0
+      ],
+      "goal": [
+        66.0,
+        71.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 119232,
+        "current_position": 57,
+        "reachable_candidates": 15018,
+        "selected_route_checks": 87,
+        "zero_gain": 87192,
+        "unchanged_view": 106
+      }
+    },
+    {
+      "seed": 20066,
+      "size": 80,
+      "split": "test",
+      "behavior": "iql",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.949375,
+      "path_length": 2153.374037042378,
+      "path_to_90_free_coverage": 1467.8256439897661,
+      "goal_distance": 0.0,
+      "steps": 2199,
+      "decisions": 104,
+      "options": 104,
+      "motion_rejections": 0,
+      "raw_return": 5845.331299833544,
+      "seconds": 106.24743591399965,
+      "stage_counts": {
+        "0": 3,
+        "1": 5,
+        "2": 2186,
+        "3": 5
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        22.0,
+        22.0
+      ],
+      "goal": [
+        66.0,
+        71.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 146494,
+        "current_position": 63,
+        "reachable_candidates": 19681,
+        "selected_route_checks": 104,
+        "zero_gain": 103874,
+        "unchanged_view": 65
+      }
+    },
+    {
+      "seed": 20066,
+      "size": 80,
+      "split": "test",
+      "behavior": "random",
+      "status": "step_limit",
+      "goal_reached": false,
+      "task_success_95": false,
+      "task_success_99": false,
+      "reachable_free_coverage": 0.8096564531104921,
+      "known_grid_coverage": 0.75890625,
+      "path_length": 4910.577407956827,
+      "path_to_90_free_coverage": null,
+      "goal_distance": 40.769636158486655,
+      "steps": 5000,
+      "decisions": 125,
+      "options": 124,
+      "motion_rejections": 0,
+      "raw_return": 4478.471133484931,
+      "seconds": 80.65776015700067,
+      "stage_counts": {
+        "0": 3,
+        "1": 4,
+        "2": 4993,
+        "3": 0
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        22.0,
+        22.0
+      ],
+      "goal": [
+        66.0,
+        71.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 82767,
+        "current_position": 91,
+        "reachable_candidates": 11673,
+        "selected_route_checks": 125,
+        "zero_gain": 56738,
+        "unchanged_view": 120,
+        "astar_unreachable": 21
+      }
+    },
+    {
+      "seed": 20076,
+      "size": 80,
+      "split": "test",
+      "behavior": "balanced",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.94890625,
+      "path_length": 1708.6007171402853,
+      "path_to_90_free_coverage": 988.9177394145462,
+      "goal_distance": 0.0,
+      "steps": 1745,
+      "decisions": 89,
+      "options": 89,
+      "motion_rejections": 0,
+      "raw_return": 5872.569965341687,
+      "seconds": 89.98815795399969,
+      "stage_counts": {
+        "0": 3,
+        "1": 35,
+        "2": 1622,
+        "3": 85
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        36.0,
+        27.0
+      ],
+      "goal": [
+        64.0,
+        59.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 156725,
+        "reachable_candidates": 16192,
+        "selected_route_checks": 89,
+        "current_position": 64,
+        "zero_gain": 121281,
+        "unchanged_view": 61
+      }
+    },
+    {
+      "seed": 20076,
+      "size": 80,
+      "split": "test",
+      "behavior": "bc",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.94890625,
+      "path_length": 2356.465565766223,
+      "path_to_90_free_coverage": 1273.5146442522646,
+      "goal_distance": 0.0,
+      "steps": 2401,
+      "decisions": 88,
+      "options": 88,
+      "motion_rejections": 0,
+      "raw_return": 5840.1767236572305,
+      "seconds": 113.4035195689994,
+      "stage_counts": {
+        "0": 3,
+        "1": 35,
+        "2": 2350,
+        "3": 13
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        36.0,
+        27.0
+      ],
+      "goal": [
+        64.0,
+        59.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 134115,
+        "reachable_candidates": 20488,
+        "selected_route_checks": 88,
+        "current_position": 50,
+        "zero_gain": 87657,
+        "unchanged_view": 175
+      }
+    },
+    {
+      "seed": 20076,
+      "size": 80,
+      "split": "test",
+      "behavior": "iql",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.94890625,
+      "path_length": 1868.1608125109042,
+      "path_to_90_free_coverage": 993.7983513082958,
+      "goal_distance": 0.0,
+      "steps": 1909,
+      "decisions": 90,
+      "options": 90,
+      "motion_rejections": 0,
+      "raw_return": 5864.591960829665,
+      "seconds": 89.3166232120002,
+      "stage_counts": {
+        "0": 3,
+        "1": 35,
+        "2": 1748,
+        "3": 123
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        36.0,
+        27.0
+      ],
+      "goal": [
+        64.0,
+        59.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 138455,
+        "reachable_candidates": 16843,
+        "selected_route_checks": 90,
+        "current_position": 59,
+        "zero_gain": 101616,
+        "unchanged_view": 66
+      }
+    },
+    {
+      "seed": 20076,
+      "size": 80,
+      "split": "test",
+      "behavior": "random",
+      "status": "step_limit",
+      "goal_reached": false,
+      "task_success_95": false,
+      "task_success_99": false,
+      "reachable_free_coverage": 0.7924270072992701,
+      "known_grid_coverage": 0.74375,
+      "path_length": 4929.768900487777,
+      "path_to_90_free_coverage": null,
+      "goal_distance": 48.953846486954035,
+      "steps": 5000,
+      "decisions": 117,
+      "options": 116,
+      "motion_rejections": 0,
+      "raw_return": 4388.511558931515,
+      "seconds": 86.24229227200158,
+      "stage_counts": {
+        "0": 3,
+        "1": 2,
+        "2": 4995,
+        "3": 0
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        36.0,
+        27.0
+      ],
+      "goal": [
+        64.0,
+        59.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 105054,
+        "reachable_candidates": 14796,
+        "selected_route_checks": 117,
+        "current_position": 80,
+        "zero_gain": 70431,
+        "unchanged_view": 102
+      }
+    },
+    {
+      "seed": 20097,
+      "size": 80,
+      "split": "test",
+      "behavior": "balanced",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.9484375,
+      "path_length": 1834.277568200247,
+      "path_to_90_free_coverage": 994.5506747127555,
+      "goal_distance": 0.0,
+      "steps": 1868,
+      "decisions": 104,
+      "options": 104,
+      "motion_rejections": 0,
+      "raw_return": 5900.286122858891,
+      "seconds": 85.56798391900156,
+      "stage_counts": {
+        "0": 3,
+        "1": 17,
+        "2": 1724,
+        "3": 124
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        22.0,
+        23.0
+      ],
+      "goal": [
+        50.0,
+        66.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 164736,
+        "reachable_candidates": 18618,
+        "selected_route_checks": 104,
+        "current_position": 81,
+        "zero_gain": 121628,
+        "unchanged_view": 140
+      }
+    },
+    {
+      "seed": 20097,
+      "size": 80,
+      "split": "test",
+      "behavior": "bc",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.94921875,
+      "path_length": 2460.3061671866926,
+      "path_to_90_free_coverage": 1308.98308741969,
+      "goal_distance": 0.0,
+      "steps": 2507,
+      "decisions": 103,
+      "options": 103,
+      "motion_rejections": 0,
+      "raw_return": 5873.984693510837,
+      "seconds": 90.1134750630008,
+      "stage_counts": {
+        "0": 3,
+        "1": 17,
+        "2": 2413,
+        "3": 74
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        22.0,
+        23.0
+      ],
+      "goal": [
+        50.0,
+        66.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 147081,
+        "reachable_candidates": 18987,
+        "selected_route_checks": 103,
+        "current_position": 67,
+        "zero_gain": 102744,
+        "unchanged_view": 72
+      }
+    },
+    {
+      "seed": 20097,
+      "size": 80,
+      "split": "test",
+      "behavior": "iql",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.94890625,
+      "path_length": 2008.7191204129417,
+      "path_to_90_free_coverage": 1000.1123670896568,
+      "goal_distance": 0.0,
+      "steps": 2054,
+      "decisions": 113,
+      "options": 113,
+      "motion_rejections": 0,
+      "raw_return": 5894.564045584752,
+      "seconds": 92.68346297100106,
+      "stage_counts": {
+        "0": 3,
+        "1": 20,
+        "2": 1968,
+        "3": 63
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        22.0,
+        23.0
+      ],
+      "goal": [
+        50.0,
+        66.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 181476,
+        "reachable_candidates": 20683,
+        "selected_route_checks": 113,
+        "current_position": 80,
+        "zero_gain": 133105,
+        "unchanged_view": 118
+      }
+    },
+    {
+      "seed": 20097,
+      "size": 80,
+      "split": "test",
+      "behavior": "random",
+      "status": "goal_reached",
+      "goal_reached": true,
+      "task_success_95": true,
+      "task_success_99": true,
+      "reachable_free_coverage": 1.0,
+      "known_grid_coverage": 0.94828125,
+      "path_length": 4760.488565429861,
+      "path_to_90_free_coverage": 4457.842820194662,
+      "goal_distance": 0.0,
+      "steps": 4836,
+      "decisions": 157,
+      "options": 157,
+      "motion_rejections": 0,
+      "raw_return": 5752.97557499752,
+      "seconds": 57.37813580399961,
+      "stage_counts": {
+        "0": 3,
+        "1": 6,
+        "2": 4827,
+        "3": 0
+      },
+      "epsilon": 0.0,
+      "goal_tolerance": 1e-05,
+      "complete_coverage": true,
+      "residual_cell_limit": 0,
+      "detail_scan": false,
+      "start": [
+        22.0,
+        23.0
+      ],
+      "goal": [
+        50.0,
+        66.0
+      ],
+      "heuristic_choice_fallback": false,
+      "execution": "AStar known-free swept-footprint safe routes",
+      "selection_counts": {
+        "candidates_considered": 146512,
+        "reachable_candidates": 8621,
+        "selected_route_checks": 157,
+        "current_position": 91,
+        "zero_gain": 126807,
+        "unchanged_view": 167
+      }
+    }
+  ],
+  "errors": [],
+  "attribution": "Network chooses viewpoint. Shared A* executes routes; shared online completion audit controls final-goal navigation.",
+  "limitations": [
+    "One training seed and 15 held-out maps are an initial experiment, not a statistical superiority claim.",
+    "Ground truth is used after each episode for reachable-free coverage only.",
+    "Short failed trajectories are not counted as efficient successful routes."
+  ],
+  "aggregate": {
+    "iql": {
+      "episodes": 15,
+      "goal_reached": 15,
+      "task_success_95": 15,
+      "task_success_99": 15,
+      "mean_path_length": 1124.4819816566726,
+      "mean_steps": 1150.6,
+      "mean_decisions": 64.0,
+      "mean_reachable_free_coverage": 1.0,
+      "mean_known_grid_coverage": 0.9274236111111112,
+      "mean_motion_rejections": 0.0,
+      "mean_seconds": 47.76346588913317,
+      "mean_goal_distance": 0.0,
+      "mean_successful_path_length": 1124.4819816566726
+    },
+    "bc": {
+      "episodes": 15,
+      "goal_reached": 15,
+      "task_success_95": 15,
+      "task_success_99": 15,
+      "mean_path_length": 1253.9070206392576,
+      "mean_steps": 1280.6666666666667,
+      "mean_decisions": 59.2,
+      "mean_reachable_free_coverage": 1.0,
+      "mean_known_grid_coverage": 0.9272256944444446,
+      "mean_motion_rejections": 0.0,
+      "mean_seconds": 48.604303809866785,
+      "mean_goal_distance": 0.0,
+      "mean_successful_path_length": 1253.9070206392576
+    },
+    "balanced": {
+      "episodes": 15,
+      "goal_reached": 15,
+      "task_success_95": 15,
+      "task_success_99": 15,
+      "mean_path_length": 1062.231065710719,
+      "mean_steps": 1086.7333333333333,
+      "mean_decisions": 61.86666666666667,
+      "mean_reachable_free_coverage": 1.0,
+      "mean_known_grid_coverage": 0.9273171296296298,
+      "mean_motion_rejections": 0.0,
+      "mean_seconds": 50.70106139226664,
+      "mean_goal_distance": 0.0,
+      "mean_successful_path_length": 1062.231065710719
+    },
+    "random": {
+      "episodes": 15,
+      "goal_reached": 12,
+      "task_success_95": 12,
+      "task_success_99": 12,
+      "mean_path_length": 2752.91412063017,
+      "mean_steps": 2799.6,
+      "mean_decisions": 93.53333333333333,
+      "mean_reachable_free_coverage": 0.9545780758756588,
+      "mean_known_grid_coverage": 0.8833125000000001,
+      "mean_motion_rejections": 0.0,
+      "mean_seconds": 35.5337347341334,
+      "mean_goal_distance": 8.816291027037641,
+      "mean_successful_path_length": 2209.3369940066946
+    }
+  },
+  "by_size": {
+    "40": {
+      "iql": {
+        "episodes": 5,
+        "goal_reached": 5,
+        "task_success_95": 5,
+        "task_success_99": 5,
+        "mean_path_length": 325.5452474372779,
+        "mean_steps": 336.2,
+        "mean_decisions": 27.6,
+        "mean_reachable_free_coverage": 1.0,
+        "mean_known_grid_coverage": 0.9011250000000001,
+        "mean_motion_rejections": 0.0,
+        "mean_seconds": 4.99911015019934,
+        "mean_goal_distance": 0.0,
+        "mean_successful_path_length": 325.5452474372779
+      },
+      "bc": {
+        "episodes": 5,
+        "goal_reached": 5,
+        "task_success_95": 5,
+        "task_success_99": 5,
+        "mean_path_length": 448.24142956108244,
+        "mean_steps": 459.2,
+        "mean_decisions": 25.4,
+        "mean_reachable_free_coverage": 1.0,
+        "mean_known_grid_coverage": 0.900625,
+        "mean_motion_rejections": 0.0,
+        "mean_seconds": 5.766099535399917,
+        "mean_goal_distance": 0.0,
+        "mean_successful_path_length": 448.24142956108244
+      },
+      "balanced": {
+        "episodes": 5,
+        "goal_reached": 5,
+        "task_success_95": 5,
+        "task_success_99": 5,
+        "mean_path_length": 358.58149814906244,
+        "mean_steps": 369.0,
+        "mean_decisions": 23.2,
+        "mean_reachable_free_coverage": 1.0,
+        "mean_known_grid_coverage": 0.900625,
+        "mean_motion_rejections": 0.0,
+        "mean_seconds": 4.950917929999923,
+        "mean_goal_distance": 0.0,
+        "mean_successful_path_length": 358.58149814906244
+      },
+      "random": {
+        "episodes": 5,
+        "goal_reached": 5,
+        "task_success_95": 5,
+        "task_success_99": 5,
+        "mean_path_length": 875.9704193674759,
+        "mean_steps": 897.4,
+        "mean_decisions": 45.6,
+        "mean_reachable_free_coverage": 1.0,
+        "mean_known_grid_coverage": 0.9018750000000001,
+        "mean_motion_rejections": 0.0,
+        "mean_seconds": 8.230620883800293,
+        "mean_goal_distance": 0.0,
+        "mean_successful_path_length": 875.9704193674759
+      }
+    },
+    "60": {
+      "iql": {
+        "episodes": 5,
+        "goal_reached": 5,
+        "task_success_95": 5,
+        "task_success_99": 5,
+        "mean_path_length": 1038.660245734083,
+        "mean_steps": 1060.6,
+        "mean_decisions": 57.0,
+        "mean_reachable_free_coverage": 1.0,
+        "mean_known_grid_coverage": 0.9323333333333335,
+        "mean_motion_rejections": 0.0,
+        "mean_seconds": 31.006963312600057,
+        "mean_goal_distance": 0.0,
+        "mean_successful_path_length": 1038.660245734083
+      },
+      "bc": {
+        "episodes": 5,
+        "goal_reached": 5,
+        "task_success_95": 5,
+        "task_success_99": 5,
+        "mean_path_length": 1022.2135661146137,
+        "mean_steps": 1044.2,
+        "mean_decisions": 49.4,
+        "mean_reachable_free_coverage": 1.0,
+        "mean_known_grid_coverage": 0.9323333333333332,
+        "mean_motion_rejections": 0.0,
+        "mean_seconds": 24.417438131800374,
+        "mean_goal_distance": 0.0,
+        "mean_successful_path_length": 1022.2135661146137
+      },
+      "balanced": {
+        "episodes": 5,
+        "goal_reached": 5,
+        "task_success_95": 5,
+        "task_success_99": 5,
+        "mean_path_length": 942.1809252268474,
+        "mean_steps": 964.4,
+        "mean_decisions": 50.4,
+        "mean_reachable_free_coverage": 1.0,
+        "mean_known_grid_coverage": 0.9323888888888889,
+        "mean_motion_rejections": 0.0,
+        "mean_seconds": 24.529478545999517,
+        "mean_goal_distance": 0.0,
+        "mean_successful_path_length": 942.1809252268474
+      },
+      "random": {
+        "episodes": 5,
+        "goal_reached": 5,
+        "task_success_95": 5,
+        "task_success_99": 5,
+        "mean_path_length": 2513.5361414827335,
+        "mean_steps": 2558.0,
+        "mean_decisions": 94.8,
+        "mean_reachable_free_coverage": 1.0,
+        "mean_known_grid_coverage": 0.9334999999999999,
+        "mean_motion_rejections": 0.0,
+        "mean_seconds": 29.14004651539981,
+        "mean_goal_distance": 0.0,
+        "mean_successful_path_length": 2513.5361414827335
+      }
+    },
+    "80": {
+      "iql": {
+        "episodes": 5,
+        "goal_reached": 5,
+        "task_success_95": 5,
+        "task_success_99": 5,
+        "mean_path_length": 2009.2404517986572,
+        "mean_steps": 2055.0,
+        "mean_decisions": 107.4,
+        "mean_reachable_free_coverage": 1.0,
+        "mean_known_grid_coverage": 0.9488125000000001,
+        "mean_motion_rejections": 0.0,
+        "mean_seconds": 107.28432420460013,
+        "mean_goal_distance": 0.0,
+        "mean_successful_path_length": 2009.2404517986572
+      },
+      "bc": {
+        "episodes": 5,
+        "goal_reached": 5,
+        "task_success_95": 5,
+        "task_success_99": 5,
+        "mean_path_length": 2291.2660662420767,
+        "mean_steps": 2338.6,
+        "mean_decisions": 102.8,
+        "mean_reachable_free_coverage": 1.0,
+        "mean_known_grid_coverage": 0.94871875,
+        "mean_motion_rejections": 0.0,
+        "mean_seconds": 115.62937376240006,
+        "mean_goal_distance": 0.0,
+        "mean_successful_path_length": 2291.2660662420767
+      },
+      "balanced": {
+        "episodes": 5,
+        "goal_reached": 5,
+        "task_success_95": 5,
+        "task_success_99": 5,
+        "mean_path_length": 1885.9307737562467,
+        "mean_steps": 1926.8,
+        "mean_decisions": 112.0,
+        "mean_reachable_free_coverage": 1.0,
+        "mean_known_grid_coverage": 0.9489374999999999,
+        "mean_motion_rejections": 0.0,
+        "mean_seconds": 122.62278770080047,
+        "mean_goal_distance": 0.0,
+        "mean_successful_path_length": 1885.9307737562467
+      },
+      "random": {
+        "episodes": 5,
+        "goal_reached": 2,
+        "task_success_95": 2,
+        "task_success_99": 2,
+        "mean_path_length": 4869.2358010402995,
+        "mean_steps": 4943.4,
+        "mean_decisions": 140.2,
+        "mean_reachable_free_coverage": 0.8637342276269762,
+        "mean_known_grid_coverage": 0.8145624999999999,
+        "mean_motion_rejections": 0.0,
+        "mean_seconds": 69.23053680320008,
+        "mean_goal_distance": 26.448873081112925,
+        "mean_successful_path_length": 4782.255561914642
+      }
+    }
+  },
+  "paired_successful_maps": {
+    "bc": {
+      "matched_successful_maps": 15,
+      "mean_path_ratio_to_balanced": 1.204185434495859,
+      "pooled_path_ratio_to_balanced": 1.1804465724228201
+    },
+    "iql": {
+      "matched_successful_maps": 15,
+      "mean_path_ratio_to_balanced": 1.0464580447601661,
+      "pooled_path_ratio_to_balanced": 1.0586039308728963
+    },
+    "random": {
+      "matched_successful_maps": 12,
+      "mean_path_ratio_to_balanced": 2.6200213606302976,
+      "pooled_path_ratio_to_balanced": 2.607822369985461
+    }
+  }
+}

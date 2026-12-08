@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-08",
+  "files": [
+    {
+      "source": "astar.py",
+      "destination": "astar.py",
+      "source_sha256": "c0870c10c8c53fbf72c731161a54e4fab51c30d7e8b2947eb716ac69abf0760a",
+      "packaged_sha256": "c0870c10c8c53fbf72c731161a54e4fab51c30d7e8b2947eb716ac69abf0760a",
+      "change": "unchanged"
+    },
+    {
+      "source": "check_dataset.py",
+      "destination": "check_dataset.py",
+      "source_sha256": "77506e117f5f9d31f62e0070734c7d8334d4e0a0a2d596e25fd1f1c5429caa3e",
+      "packaged_sha256": "77506e117f5f9d31f62e0070734c7d8334d4e0a0a2d596e25fd1f1c5429caa3e",
+      "change": "unchanged"
+    },
+    {
+      "source": "comparison_policy.py",
+      "destination": "comparison_policy.py",
+      "source_sha256": "c563e3ca35caba39809b7dbb9c3e74eb7b4051c4b1ef036cd320fe62553ad7b8",
+      "packaged_sha256": "c563e3ca35caba39809b7dbb9c3e74eb7b4051c4b1ef036cd320fe62553ad7b8",
+      "change": "unchanged"
+    },
+    {
+      "source": "coverage_benchmark.py",
+      "destination": "coverage_benchmark.py",
+      "source_sha256": "3ef060920534c8e9684c1437afce206c0fd3122bcb812bed4e54140220a1f078",
+      "packaged_sha256": "3ef060920534c8e9684c1437afce206c0fd3122bcb812bed4e54140220a1f078",
+      "change": "unchanged"
+    },
+    {
+      "source": "dataset.py",
+      "destination": "dataset.py",
+      "source_sha256": "0848d5472d286b38674243418c73bfbed28918509ba8bb2c574a69af42685363",
+      "packaged_sha256": "0848d5472d286b38674243418c73bfbed28918509ba8bb2c574a69af42685363",
+      "change": "unchanged"
+    },
+    {
+      "source": "demo.py",
+      "destination": "demo.py",
+      "source_sha256": "0f63a0cdd3cb7127bb177e683b98435a3cb32f5d816fd707ba577d2315c032ee",
+      "packaged_sha256": "0f63a0cdd3cb7127bb177e683b98435a3cb32f5d816fd707ba577d2315c032ee",
+      "change": "unchanged"
+    },
+    {
+      "source": "exploration_tour.py",
+      "destination": "exploration_tour.py",
+      "source_sha256": "5fb46b194f8f9d7ee89976d7d433a3f0347b1ff4da229f9982dac1499c469b95",
+      "packaged_sha256": "5fb46b194f8f9d7ee89976d7d433a3f0347b1ff4da229f9982dac1499c469b95",
+      "change": "unchanged"
+    },
+    {
+      "source": "frontier.py",
+      "destination": "frontier.py",
+      "source_sha256": "be90911114bf16d909b59df0604efff2e47d5143b922774f071255b8d734de09",
+      "packaged_sha256": "be90911114bf16d909b59df0604efff2e47d5143b922774f071255b8d734de09",
+      "change": "unchanged"
+    },
+    {
+      "source": "generate_dataset.py",
+      "destination": "generate_dataset.py",
+      "source_sha256": "45bde4fde790de7a825d2f7744a550e689787f4c9c746a4f5f03919e234feec2",
+      "packaged_sha256": "45bde4fde790de7a825d2f7744a550e689787f4c9c746a4f5f03919e234feec2",
+      "change": "unchanged"
+    },
+    {
+      "source": "legacy_topology_graph.py",
+      "destination": "legacy_topology_graph.py",
+      "source_sha256": "15029a389fdafe56d427b4d1b47cf15d7a8a424f52b40a7f860bbaabb865ac26",
+      "packaged_sha256": "15029a389fdafe56d427b4d1b47cf15d7a8a424f52b40a7f860bbaabb865ac26",
+      "change": "unchanged"
+    },
+    {
+      "source": "mapping.py",
+      "destination": "mapping.py",
+      "source_sha256": "5ab21eca6a63164de61a69fc1746e68c1cc5831f0798a279ccfb583c90f1a460",
+      "packaged_sha256": "5ab21eca6a63164de61a69fc1746e68c1cc5831f0798a279ccfb583c90f1a460",
+      "change": "unchanged"
+    },
+    {
+      "source": "maze_env.py",
+      "destination": "maze_env.py",
+      "source_sha256": "992b246a3346f141f6a6ff8dcc1949020268553c635431f0dee6b3b82e6453bf",
+      "packaged_sha256": "992b246a3346f141f6a6ff8dcc1949020268553c635431f0dee6b3b82e6453bf",
+      "change": "unchanged"
+    },
+    {
+      "source": "planner.py",
+      "destination": "planner.py",
+      "source_sha256": "a2521c9fa3653224b371012c1738623a4e54f9da6b25f7415120ad0d993c5db5",
+      "packaged_sha256": "a2521c9fa3653224b371012c1738623a4e54f9da6b25f7415120ad0d993c5db5",
+      "change": "unchanged"
+    },
+    {
+      "source": "proposal_experiments.py",
+      "destination": "proposal_experiments.py",
+      "source_sha256": "fb3250972631448064b0164d181975c92d950289d0b6535580e4946107607fe5",
+      "packaged_sha256": "fb3250972631448064b0164d181975c92d950289d0b6535580e4946107607fe5",
+      "change": "unchanged"
+    },
+    {
+      "source": "render_validation.py",
+      "destination": "render_validation.py",
+      "source_sha256": "ead97a6a84dd2832eb39d2ad0f8b88478730834ed0ec3d8767b8879a29816638",
+      "packaged_sha256": "ead97a6a84dd2832eb39d2ad0f8b88478730834ed0ec3d8767b8879a29816638",
+      "change": "unchanged"
+    },
+    {
+      "source": "robot.py",
+      "destination": "robot.py",
+      "source_sha256": "f56bf09ef99b9df58ce9cc5ae57df003bc98a4cfb64049ec29c81ddd8135eecb",
+      "packaged_sha256": "f56bf09ef99b9df58ce9cc5ae57df003bc98a4cfb64049ec29c81ddd8135eecb",
+      "change": "unchanged"
+    },
+    {
+      "source": "robot_camera.py",
+      "destination": "robot_camera.py",
+      "source_sha256": "bce903d77565724d4126fb7d41bcd72933a9f24da065b9568ac9f98aabc839ee",
+      "packaged_sha256": "bce903d77565724d4126fb7d41bcd72933a9f24da065b9568ac9f98aabc839ee",
+      "change": "unchanged"
+    },
+    {
+      "source": "runtime_metrics.py",
+      "destination": "runtime_metrics.py",
+      "source_sha256": "f28083e11700baed28f973dd590529daa2228e175e0a65bfc3bdfe0a7de4a143",
+      "packaged_sha256": "f28083e11700baed28f973dd590529daa2228e175e0a65bfc3bdfe0a7de4a143",
+      "change": "unchanged"
+    },
+    {
+      "source": "sensor.py",
+      "destination": "sensor.py",
+      "source_sha256": "559359b711038c5457b696e23de8dc6fc0498d4d501190bb2929d96da5f99348",
+      "packaged_sha256": "559359b711038c5457b696e23de8dc6fc0498d4d501190bb2929d96da5f99348",
+      "change": "unchanged"
+    },
+    {
+      "source": "stage.py",
+      "destination": "stage.py",
+      "source_sha256": "5b0ea4d69c0bb3b2e23bac1a627b7ac863e16e615854953ffd7132c162c48fb1",
+      "packaged_sha256": "5b0ea4d69c0bb3b2e23bac1a627b7ac863e16e615854953ffd7132c162c48fb1",
+      "change": "unchanged"
+    },
+    {
+      "source": "state.py",
+      "destination": "state.py",
+      "source_sha256": "67289ed535fbf354eef3e662f106f2cc099d4e52f5a5506dbcd5ba07c9a6602d",
+      "packaged_sha256": "67289ed535fbf354eef3e662f106f2cc099d4e52f5a5506dbcd5ba07c9a6602d",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_3d_demo.py",
+      "destination": "tests/test_3d_demo.py",
+      "source_sha256": "a543b1e9fc4a2981e61a72c577490cb5a8a0792680a48c3ae31d131ab0e89ba8",
+      "packaged_sha256": "a543b1e9fc4a2981e61a72c577490cb5a8a0792680a48c3ae31d131ab0e89ba8",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_camera_controls.py",
+      "destination": "tests/test_camera_controls.py",
+      "source_sha256": "cb04fe944acb9c7744dd6cdf11f3e90ccada04b6bcdd8d5de32835e12db0279c",
+      "packaged_sha256": "cb04fe944acb9c7744dd6cdf11f3e90ccada04b6bcdd8d5de32835e12db0279c",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_comparison_policy.py",
+      "destination": "tests/test_comparison_policy.py",
+      "source_sha256": "66909adfb972cb69b2089b2f417a6c28bccd8aa0e3fbbcddfc8928a91ab48944",
+      "packaged_sha256": "66909adfb972cb69b2089b2f417a6c28bccd8aa0e3fbbcddfc8928a91ab48944",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_completion_certificate.py",
+      "destination": "tests/test_completion_certificate.py",
+      "source_sha256": "23f9e0db6524f0331922b6b99a6cfb17ac14ffa6f715bcbebc235fc933125c38",
+      "packaged_sha256": "23f9e0db6524f0331922b6b99a6cfb17ac14ffa6f715bcbebc235fc933125c38",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_coverage_benchmark.py",
+      "destination": "tests/test_coverage_benchmark.py",
+      "source_sha256": "e97d1c306cd06ab09c9e1ae7cba162f44854810a1fe16865aadfcccd28494ebf",
+      "packaged_sha256": "84630b939eed8cd6e12e4223e8f4202363b8ad9a76af6974806acb6adbaa2620",
+      "change": "test relocation/import portability only"
+    },
+    {
+      "source": "test_coverage_footprint.py",
+      "destination": "tests/test_coverage_footprint.py",
+      "source_sha256": "0ec4542e96ec175e92283c9e0d678722f101fc06832ad4ad8e9aa3c75c5141ee",
+      "packaged_sha256": "0ec4542e96ec175e92283c9e0d678722f101fc06832ad4ad8e9aa3c75c5141ee",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_detail_integration.py",
+      "destination": "tests/test_detail_integration.py",
+      "source_sha256": "46cd6d5f3742aa14a56476ba5976044e97bfff06d08e76739710c314c67bb860",
+      "packaged_sha256": "46cd6d5f3742aa14a56476ba5976044e97bfff06d08e76739710c314c67bb860",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_detail_scan.py",
+      "destination": "tests/test_detail_scan.py",
+      "source_sha256": "234b33d02ef944e7e46496ed762c50b9448bb6aaddc1a582a68bd1269eab5673",
+      "packaged_sha256": "234b33d02ef944e7e46496ed762c50b9448bb6aaddc1a582a68bd1269eab5673",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_display_performance.py",
+      "destination": "tests/test_display_performance.py",
+      "source_sha256": "e9fa302c2fe20fe257a822c15d4c02f5d69098541772c85ce579ac83f30e4010",
+      "packaged_sha256": "e9fa302c2fe20fe257a822c15d4c02f5d69098541772c85ce579ac83f30e4010",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_exploration_tour.py",
+      "destination": "tests/test_exploration_tour.py",
+      "source_sha256": "441326b7406833293e7b998162439c9510a544d341b407dc01c4830d04ea2f82",
+      "packaged_sha256": "441326b7406833293e7b998162439c9510a544d341b407dc01c4830d04ea2f82",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_highlevel_hooks.py",
+      "destination": "tests/test_highlevel_hooks.py",
+      "source_sha256": "332c8ca5e42198b0505030487b78800f8737d4c9008eb4073d883fde57343029",
+      "packaged_sha256": "c5f2e136840fe89594b656dab9bf7ad7c28deef317e48aee0882fc5b499a5b2e",
+      "change": "test relocation/import portability only"
+    },
+    {
+      "source": "test_invalid_goal_exploration.py",
+      "destination": "tests/test_invalid_goal_exploration.py",
+      "source_sha256": "3159342708e5e69aee879d151c53b33fc30d6ec1f764ebb5c2db77b468739c22",
+      "packaged_sha256": "d4e3bb57229017b911bb52b7de72f16e85ba0fdf1a14d425f0eeb9aa988d7ab6",
+      "change": "test relocation/import portability only"
+    },
+    {
+      "source": "test_proposal_dataset.py",
+      "destination": "tests/test_proposal_dataset.py",
+      "source_sha256": "44beb83b802ac805f1ae8f130324c41281520c185b6dad63a73b84dfc84e8e7e",
+      "packaged_sha256": "44beb83b802ac805f1ae8f130324c41281520c185b6dad63a73b84dfc84e8e7e",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_proposal_structure.py",
+      "destination": "tests/test_proposal_structure.py",
+      "source_sha256": "75ceea0851757ef44ab0749fb4e01b705c390460fdc130d0a1354005602eb506",
+      "packaged_sha256": "75ceea0851757ef44ab0749fb4e01b705c390460fdc130d0a1354005602eb506",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_robot_camera.py",
+      "destination": "tests/test_robot_camera.py",
+      "source_sha256": "709cb61efc76ad052025f748ccc5dfdbeabc5b5798d96cf00b3b5ed57d3d3a9b",
+      "packaged_sha256": "709cb61efc76ad052025f748ccc5dfdbeabc5b5798d96cf00b3b5ed57d3d3a9b",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_robot_eye.py",
+      "destination": "tests/test_robot_eye.py",
+      "source_sha256": "9bee0f75d8d99aa1dbb2f6ca68530541a54f8781b0c9e584bd976ccbf317003f",
+      "packaged_sha256": "9bee0f75d8d99aa1dbb2f6ca68530541a54f8781b0c9e584bd976ccbf317003f",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_robot_footprint.py",
+      "destination": "tests/test_robot_footprint.py",
+      "source_sha256": "ff019b12e420811ee55ed7faeb9de2005b97b21466043cbf45dd953d8ba3712b",
+      "packaged_sha256": "ff019b12e420811ee55ed7faeb9de2005b97b21466043cbf45dd953d8ba3712b",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_runtime_metrics.py",
+      "destination": "tests/test_runtime_metrics.py",
+      "source_sha256": "dde46f15f107868d6f2dbb5a5154379b61256b3f909e44eb280e05b61d258e23",
+      "packaged_sha256": "dde46f15f107868d6f2dbb5a5154379b61256b3f909e44eb280e05b61d258e23",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_skip_residuals.py",
+      "destination": "tests/test_skip_residuals.py",
+      "source_sha256": "fe02b742b00c79c37015f9c689872282e44a094000b44e2c530770c59e1a67d9",
+      "packaged_sha256": "bcbf4c41dd651d7674668107d436842d874e65d42a0e53fa2a6a38c78bab3376",
+      "change": "test relocation/import portability only"
+    },
+    {
+      "source": "test_smooth_motion.py",
+      "destination": "tests/test_smooth_motion.py",
+      "source_sha256": "606ed56d3b2df6ffe6cef5363382f808206fd3f0fd14b65803b07fac0f5c99c2",
+      "packaged_sha256": "606ed56d3b2df6ffe6cef5363382f808206fd3f0fd14b65803b07fac0f5c99c2",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_topology_incremental.py",
+      "destination": "tests/test_topology_incremental.py",
+      "source_sha256": "04a393f5fe740deb85e5bfa3e2f571f85a7b722eeaf7abe9de3f224e4c0e5d9a",
+      "packaged_sha256": "cd14b6533abdfc11788422889d0c2a383d72cf23d8f543c8d455d62945beccf6",
+      "change": "test relocation/import portability only"
+    },
+    {
+      "source": "test_tour_efficiency.py",
+      "destination": "tests/test_tour_efficiency.py",
+      "source_sha256": "71cb9193ae018af9a9c0545602b1b775f346a4df950e0971704afd3a0aac62e6",
+      "packaged_sha256": "71cb9193ae018af9a9c0545602b1b775f346a4df950e0971704afd3a0aac62e6",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_viewer_3d.py",
+      "destination": "tests/test_viewer_3d.py",
+      "source_sha256": "7ecbb9812aff521ca80f5506b949af0d2c7e7492540dc7d3b4275763b8e0c64e",
+      "packaged_sha256": "7ecbb9812aff521ca80f5506b949af0d2c7e7492540dc7d3b4275763b8e0c64e",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_visual_dashboard.py",
+      "destination": "tests/test_visual_dashboard.py",
+      "source_sha256": "4925aef2b181a0f3da1857b9bb721ee3dfd16221068475ff8df07a22d2ecc733",
+      "packaged_sha256": "4925aef2b181a0f3da1857b9bb721ee3dfd16221068475ff8df07a22d2ecc733",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_visual_history.py",
+      "destination": "tests/test_visual_history.py",
+      "source_sha256": "c5df8e718f984b900a708be2f28204bd964bb3cc4a3239e96fb0196f211cc8d4",
+      "packaged_sha256": "c5df8e718f984b900a708be2f28204bd964bb3cc4a3239e96fb0196f211cc8d4",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_visual_metadata.py",
+      "destination": "tests/test_visual_metadata.py",
+      "source_sha256": "e2d3264daae3d9a6301c6de604e4589e429f1745b9f870b322a5de6eef88dd7d",
+      "packaged_sha256": "e2d3264daae3d9a6301c6de604e4589e429f1745b9f870b322a5de6eef88dd7d",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_visual_metrics.py",
+      "destination": "tests/test_visual_metrics.py",
+      "source_sha256": "aa84f546936984ea22cebe5d551d1cc43b796060afed66bd71cdde0aec3c52c7",
+      "packaged_sha256": "aa84f546936984ea22cebe5d551d1cc43b796060afed66bd71cdde0aec3c52c7",
+      "change": "unchanged"
+    },
+    {
+      "source": "test_visual_replay.py",
+      "destination": "tests/test_visual_replay.py",
+      "source_sha256": "e4cfb8b8242fbd003ffa1e17961295f48eff76ca477d9de9fad9d6d73e2ac1a8",
+      "packaged_sha256": "e4cfb8b8242fbd003ffa1e17961295f48eff76ca477d9de9fad9d6d73e2ac1a8",
+      "change": "unchanged"
+    },
+    {
+      "source": "topology.py",
+      "destination": "topology.py",
+      "source_sha256": "c949cf40ca485e309a38a0b481d567b16d62675cb5e6d85db42e5bcc69a75708",
+      "packaged_sha256": "c949cf40ca485e309a38a0b481d567b16d62675cb5e6d85db42e5bcc69a75708",
+      "change": "unchanged"
+    },
+    {
+      "source": "topology_graph.py",
+      "destination": "topology_graph.py",
+      "source_sha256": "7183c9dda37e861cb741b9286728103698dce3ac0b17cf590e97f93d93c0ecd5",
+      "packaged_sha256": "7183c9dda37e861cb741b9286728103698dce3ac0b17cf590e97f93d93c0ecd5",
+      "change": "unchanged"
+    },
+    {
+      "source": "utils.py",
+      "destination": "utils.py",
+      "source_sha256": "ed815aba0f0ebf25222a4381cae4068ed28a64f3e5d79feaeaab3d271a31df48",
+      "packaged_sha256": "ed815aba0f0ebf25222a4381cae4068ed28a64f3e5d79feaeaab3d271a31df48",
+      "change": "unchanged"
+    },
+    {
+      "source": "viewer_3d.py",
+      "destination": "viewer_3d.py",
+      "source_sha256": "d3ec8daf19e7dba4e8c7ae2cb9a8603df2faaafad122e4a6cf66ef002fe28408",
+      "packaged_sha256": "d3ec8daf19e7dba4e8c7ae2cb9a8603df2faaafad122e4a6cf66ef002fe28408",
+      "change": "unchanged"
+    },
+    {
+      "source": "visual_dashboard.py",
+      "destination": "visual_dashboard.py",
+      "source_sha256": "b85feb623239096a9c4fec4f6433215a9a2d59a7eb2e1b310c840fd5eff105c2",
+      "packaged_sha256": "b85feb623239096a9c4fec4f6433215a9a2d59a7eb2e1b310c840fd5eff105c2",
+      "change": "unchanged"
+    },
+    {
+      "source": "visual_history.py",
+      "destination": "visual_history.py",
+      "source_sha256": "264427c617710f4b90f2b6ae0868468aec5e8c87bba34c0a13b52646a37b39f0",
+      "packaged_sha256": "264427c617710f4b90f2b6ae0868468aec5e8c87bba34c0a13b52646a37b39f0",
+      "change": "unchanged"
+    },
+    {
+      "source": "visual_metrics.py",
+      "destination": "visual_metrics.py",
+      "source_sha256": "4683a24ea7a6d22df72263381462581d45867987c6efb57e1c454bbbd1548ca0",
+      "packaged_sha256": "4683a24ea7a6d22df72263381462581d45867987c6efb57e1c454bbbd1548ca0",
+      "change": "unchanged"
+    },
+    {
+      "source": "visual_style.py",
+      "destination": "visual_style.py",
+      "source_sha256": "863bca5836a9ac730470417d6b88b7be78fc745477953b61ca8237c5348824d5",
+      "packaged_sha256": "863bca5836a9ac730470417d6b88b7be78fc745477953b61ca8237c5348824d5",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/__init__.py",
+      "destination": "offline_rl/__init__.py",
+      "source_sha256": "9bf26b4af586ac3970c653c9e775c2df8573642d0438b7d035babff50095aee1",
+      "packaged_sha256": "9bf26b4af586ac3970c653c9e775c2df8573642d0438b7d035babff50095aee1",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/collect.py",
+      "destination": "offline_rl/collect.py",
+      "source_sha256": "ba64be2bd4a5638dfc65906c39d04cce5b36bde2cebcc90ffc6ec48ea2946786",
+      "packaged_sha256": "ba64be2bd4a5638dfc65906c39d04cce5b36bde2cebcc90ffc6ec48ea2946786",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/data.py",
+      "destination": "offline_rl/data.py",
+      "source_sha256": "f9b6b10f453d19954dce1ac9ccfc1b3e94e7af06954bc95d0f45456fa5765b2c",
+      "packaged_sha256": "f9b6b10f453d19954dce1ac9ccfc1b3e94e7af06954bc95d0f45456fa5765b2c",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/evaluate.py",
+      "destination": "offline_rl/evaluate.py",
+      "source_sha256": "fd8337473dfdafd2c9253ae34386ded288189bc57b9bbe0f40d4b8755f5b169e",
+      "packaged_sha256": "fd8337473dfdafd2c9253ae34386ded288189bc57b9bbe0f40d4b8755f5b169e",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/evaluate_checkpoint.py",
+      "destination": "offline_rl/evaluate_checkpoint.py",
+      "source_sha256": "97bab38d7bf5dd927aaf62b339b48adbc973f7f4c1ad7b7b016a6e86251f23dc",
+      "packaged_sha256": "97bab38d7bf5dd927aaf62b339b48adbc973f7f4c1ad7b7b016a6e86251f23dc",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/highlevel_adapter.py",
+      "destination": "offline_rl/highlevel_adapter.py",
+      "source_sha256": "e7ef77bc692acdff2c0d0a550e184603340b4904107887d94441894acee40609",
+      "packaged_sha256": "e7ef77bc692acdff2c0d0a550e184603340b4904107887d94441894acee40609",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/highlevel_collect.py",
+      "destination": "offline_rl/highlevel_collect.py",
+      "source_sha256": "ddd7ddc6bf3d77790da1adafc1c53650e59b2ec92d7b3def2258016bafe1841d",
+      "packaged_sha256": "ddd7ddc6bf3d77790da1adafc1c53650e59b2ec92d7b3def2258016bafe1841d",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/highlevel_evaluate.py",
+      "destination": "offline_rl/highlevel_evaluate.py",
+      "source_sha256": "0b406ab950d78fe719cdeb0cca688b427745678f91e3a1e48d7685f1272b98d1",
+      "packaged_sha256": "0b406ab950d78fe719cdeb0cca688b427745678f91e3a1e48d7685f1272b98d1",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/highlevel_model.py",
+      "destination": "offline_rl/highlevel_model.py",
+      "source_sha256": "bd7c5d40aac76d906b7af88c48ce63caf82c1e6fad476e8811c89c00acabc8aa",
+      "packaged_sha256": "bd7c5d40aac76d906b7af88c48ce63caf82c1e6fad476e8811c89c00acabc8aa",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/highlevel_report.py",
+      "destination": "offline_rl/highlevel_report.py",
+      "source_sha256": "2e3d8150d7fdc2e7b5eea54245e13b0d4a18bcacd8ba0df968eafb034cc6202a",
+      "packaged_sha256": "2e3d8150d7fdc2e7b5eea54245e13b0d4a18bcacd8ba0df968eafb034cc6202a",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/highlevel_train.py",
+      "destination": "offline_rl/highlevel_train.py",
+      "source_sha256": "bd014b5d3ddf0bdc0a232756f65ee2df796b9e63a9ed2fd8a902a7bee93e8acf",
+      "packaged_sha256": "bd014b5d3ddf0bdc0a232756f65ee2df796b9e63a9ed2fd8a902a7bee93e8acf",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/iql.py",
+      "destination": "offline_rl/iql.py",
+      "source_sha256": "db45b71e60e12d30705e5587a2f75140a5bab169cdb74ea1ac7302c20ea271b2",
+      "packaged_sha256": "db45b71e60e12d30705e5587a2f75140a5bab169cdb74ea1ac7302c20ea271b2",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/test_data.py",
+      "destination": "tests/test_data.py",
+      "source_sha256": "9279ed8b083dd37a6dc9ddef220704bcfda49621af62d71a30624e66d6317113",
+      "packaged_sha256": "892f262eef1844d6933fc1fa732dfb631406ded600bd964efa6e2441eb833567",
+      "change": "test relocation/import portability only"
+    },
+    {
+      "source": "offline_rl/test_highlevel_adapter.py",
+      "destination": "tests/test_highlevel_adapter.py",
+      "source_sha256": "e726a567f1059ba469f508b6b09905168d4632b7d6da77e35c4774e9b9aac6e9",
+      "packaged_sha256": "e726a567f1059ba469f508b6b09905168d4632b7d6da77e35c4774e9b9aac6e9",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/test_highlevel_data.py",
+      "destination": "tests/test_highlevel_data.py",
+      "source_sha256": "bd3672c4130bf9d71b13f312ff1187c00c6af4cf60febbdaa3aa3a8b50dd48a0",
+      "packaged_sha256": "bd3672c4130bf9d71b13f312ff1187c00c6af4cf60febbdaa3aa3a8b50dd48a0",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/test_highlevel_model.py",
+      "destination": "tests/test_highlevel_model.py",
+      "source_sha256": "3feb35014dca981590492cad35966117ac58bf9fa8818a2e7cb018dd5c6474df",
+      "packaged_sha256": "3feb35014dca981590492cad35966117ac58bf9fa8818a2e7cb018dd5c6474df",
+      "change": "unchanged"
+    },
+    {
+      "source": "offline_rl/test_iql.py",
+      "destination": "tests/test_iql.py",
+      "source_sha256": "095267e09a08961aa6779278cd861a165e29adc16d878e06ef90c093aa469e97",
+      "packaged_sha256": "d5c3af9d98b743924cae1918921efcfac077484d245cfb716885a50c605263ef",
+      "change": "test relocation/import portability only"
+    },
+    {
+      "source": "offline_rl/train.py",
+      "destination": "offline_rl/train.py",
+      "source_sha256": "8b6133f67d64604ea39b2156980cfec29a0d92e181e29a90537239ca8c2abfc2",
+      "packaged_sha256": "8b6133f67d64604ea39b2156980cfec29a0d92e181e29a90537239ca8c2abfc2",
+      "change": "unchanged"
+    }
+  ],
+  "fixture": {
+    "path": "tests/fixtures/topology_before.py",
+    "sha256": "7a1e1b2364e2e40570bc6dc5962b158cbf2c4336bf640e4e3fcb4a9972b61d8c"
+  }
+}
