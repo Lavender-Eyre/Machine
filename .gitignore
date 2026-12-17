@@ -28,7 +28,7 @@ backup_*/
 *.webm
 *.avi
 *.mov
-# Small reviewed demonstration assets may be explicitly added here later.
+# Published examples
 !demos/media/*.mp4
 !demos/media/*.webm
 !demos/media/*.gif
@@ -38,3 +38,6 @@ report/*.log
 report/*.out
 report/*.toc
 report/*.synctex.gz
+
+# Extracted experiment archives
+records/

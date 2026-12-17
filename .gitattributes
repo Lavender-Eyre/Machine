@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.pt binary
+*.zip binary
+*.mp4 binary
+*.png binary
+*.docx binary
+*.pptx binary
+# Preserve the generator bytes recorded by the archived G3 protocol.
+run_generalization_g3.py -text whitespace=cr-at-eol
