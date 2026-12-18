@@ -2,7 +2,9 @@
 
 本模块将学习动作从连续位移 `(dx, dy)` 改为“选择当前安全候选观测位置的索引”。局部雷达、在线建图、候选生成、A*、足迹检查和探索完成审计沿用现有系统。模型负责观测位置排序；它不能直接修改机器人坐标、绕过安全检查或读取真实地图。
 
-本轮已完成 80 张训练地图、10 张验证地图上的数据采集与离线训练，并在 15 张保留测试地图上完成四方法共 60 回合的闭环评测，包含 40×40、60×60、80×80 三种尺寸。**IQL 与 BC 均在 15/15 张测试地图上观察覆盖全部可达自由区域并到达终点；IQL 的总路径仍比 balanced 基线长 5.86%，尚未证明优于启发式策略。** 真实数据与解释见第 8 节。旧连续位移模型的结果见同目录 `README.md`，其 checkpoint 不兼容本模块。
+本文记录第一轮分层实验。80 张训练地图和 10 张验证地图用于采集示范，训练后在 15 张保留测试地图上比较四种方法，共 60 回合，包含 40×40、60×60、80×80 三种尺寸。**IQL 与 BC 均在 15 张图上覆盖全部可达自由区域并到达终点，IQL 的总路程比 Balanced 长 5.86%。** 第 8 节给出逐项结果。
+
+[模块首页与选点示例](README.md) · [后续泛化与三种子消融](../results/README.md) · [旧版连续位移实验](LEGACY_CONTINUOUS.md)
 
 ## 1. 控制流程与学习边界
 
@@ -52,7 +54,17 @@ Frontier 仍为已知自由栅格中 8 邻域含未知格的边界，聚类中�
 
 ## 3. 离线 IQL 与行为克隆
 
-IQL 使用双 Q、expectile 状态价值回归及优势加权策略提取；BC 使用相同候选策略网络，以离线动作的分类交叉熵学习，不使用奖励或 Q/V。IQL 的方法依据是 [Kostrikov、Nair、Levine，Offline Reinforcement Learning with Implicit Q-Learning](https://arxiv.org/abs/2110.06169)。这里是针对可变离散候选集和持续多步动作的独立实现，不是其 D4RL 实验复现。
+两种方法使用相同结构的候选评分网络。[模型实现](highlevel_model.py)中的 `BC.update` 最小化示范动作的平均分类交叉熵，各条样本权重相同。`IQL.update` 还训练两套动作价值网络 Q 和一套状态价值网络 V。V 用非对称平方误差（expectile regression）拟合两套目标 Q 估值的较小值。策略训练使用以下权重。
+
+```text
+advantage = min(Q1_target(s, a), Q2_target(s, a)) - V(s)
+weight = min(100, exp(3 × advantage))
+actor_loss = mean(weight × cross_entropy(scores, a))
+```
+
+`s` 是本次决策的全局摘要、候选特征和掩码，`a` 是示范选中的候选编号，`scores` 是策略网络对各候选的打分。示范动作的预期回报超过当前状态的基准时，优势为正，策略会更重视这条样本。去加权消融把 `weight` 固定为 1。执行时，BC 和 IQL 都调用 `act`，在有效候选中选择策略分数最高的位置。
+
+IQL 的方法依据是 [Kostrikov、Nair、Levine，Offline Reinforcement Learning with Implicit Q-Learning](https://arxiv.org/abs/2110.06169)。本项目针对可变离散候选集和持续多步动作独立实现，评测环境为本仓库的二维迷宫。
 
 一次高层动作可持续多个机器人控制步：从选择观测位置开始，到下次实际候选决策为止。途中若扫描让原目标失去观测价值，允许提前结束该动作；不要求机器人为了已经没有收益的位置继续走过去。
 
@@ -105,7 +117,7 @@ Q_target = reward_scale * R_option
 | 优势权重 | `exp(3×advantage)`，最大 100 | 实现中 3 乘以优势；不是除数 |
 | Q 软更新 | `tau=0.005` | IQL 目标网络设置 |
 | 奖励缩放 | 学习时乘 `0.05` | 固定缩放；评测仍输出原始回报 |
-| 训练随机种子 / 设备 | `20261018`；PyTorch CPU，2 个计算线程 | 当前单个训练种子，需后续多种子复核 |
+| 训练随机种子 / 设备 | `20261018`；PyTorch CPU，2 个计算线程 | 首轮固定一个种子，后续优势加权消融另补两个种子 |
 
 所有具体数值均是本轮固定工程预设。文献支持方法形式，不支持“这些数值在本迷宫上已经最优”的结论。
 
@@ -135,58 +147,60 @@ task_success_99 = goal_reached AND reachable_free_coverage >= 0.99
 
 ## 6. 运行命令
 
-以下命令在 WSL 的 Ubuntu 终端执行。已有环境无需另装 PyTorch。
+只需核对发布的权重或重跑某张已存地图时，见[实验复现](../docs/REPRODUCIBILITY.md)。下列步骤用于从头训练，与复现文档的“重新采集与训练”部分相同，执行一遍即可。
+
+按[项目首页](../README.md)安装基础依赖和 PyTorch，在仓库根目录的 Bash 终端依次运行。新实验写入 `runs/reproduction/`，与原始归档 `runs/hierarchical_20261017/` 分开。采集、训练和评测要求各自的输出子目录尚未创建，重复实验时请统一更换目录名。
+
+### 采集示范
 
 ```bash
-cd <PROJECT_ROOT>
-PY=python
-```
-
-新采集实验（输出目录必须尚未存在；重跑时更换实验目录名）：
-
-```bash
-$PY -m offline_rl.highlevel_collect \
+python -m offline_rl.highlevel_collect \
   --source . \
-  --out runs/hierarchical_20261017/data \
+  --out runs/reproduction/data \
   --train-maps 80 --validation-maps 10 --test-maps 15 \
-  --sizes 40 60 80 --seed-start 20000 --max-steps 5000 --workers 8
+  --sizes 40 60 80 --seed-start 20000 --max-steps 5000 --workers 3
 ```
 
 中断后，在相同采集命令末尾增加 `--resume` 即可恢复；已完成且哈希验证通过的回合会保留，不重新生成。恢复时地图种子、尺寸、协议和被追踪核心源码必须一致；允许调整并发 worker 数。原来已经记录的采集错误需要检查原因，不能仅凭恢复命令就视为错误已消失。
 
-离线训练两个对照模型：
+### 训练 BC 与 IQL
 
 ```bash
-$PY -m offline_rl.highlevel_train \
-  --manifest runs/hierarchical_20261017/data/manifest.json \
-  --out runs/hierarchical_20261017/models \
+python -m offline_rl.highlevel_train \
+  --manifest runs/reproduction/data/manifest.json \
+  --out runs/reproduction/models \
   --updates 4000 --batch-size 64 --hidden-dim 64 \
   --reward-scale 0.05 --threads 2 --seed 20261018
 ```
 
-保留测试地图闭环评测：
+### 测试与生成报告
 
 ```bash
-$PY -m offline_rl.highlevel_evaluate \
-  --manifest runs/hierarchical_20261017/data/manifest.json \
-  --models runs/hierarchical_20261017/models \
-  --out runs/hierarchical_20261017/evaluation \
-  --source . --workers 8 --split test --methods iql bc balanced random
+python -m offline_rl.highlevel_evaluate \
+  --manifest runs/reproduction/data/manifest.json \
+  --models runs/reproduction/models \
+  --out runs/reproduction/evaluation \
+  --source . --workers 3 --split test --methods iql bc balanced random
+python -m offline_rl.highlevel_report --run-dir runs/reproduction
 ```
 
-运行 3D 仿真并自动选择可重复的终点：
+生成的报告位于 `runs/reproduction/report/REPORT.html`。首轮评测的配对路径比使用 `task_success_95`，逐回合 JSON 同时保留 `task_success_99`。后续泛化与消融实验统一使用后者，即到达终点且可达自由区覆盖率至少 99%。
+
+### 在三维窗口查看新训练的策略
+
+这一步还需安装可视化依赖并使用支持图形显示的终端。下例使用上面训练的 IQL 权重，自动选择可复现的终点。
 
 ```bash
-$PY demo.py \
-  --highlevel-checkpoint runs/hierarchical_20261017/models/iql_final.pt \
+python demo.py \
+  --highlevel-checkpoint runs/reproduction/models/iql_final.pt \
   --size 80 --seed 20001 --max-steps 5000 --auto-goal --view 3d \
   --complete-coverage --residual-cell-limit 0 --no-detail-scan \
-  --no-coverage-benchmark --output runs/hierarchical_20261017/interactive_iql.pkl
+  --no-coverage-benchmark --output runs/reproduction/interactive_iql.pkl
 ```
 
 若需要启动时在空白窗口点击终点，去掉 `--auto-goal`。这种人工目标可能处于墙内或不可达区域，应查看返回起点/失败结果；不能把该运行与自动可达终点的固定测试协议混为一谈。完成后仿真窗口仍保持最终状态，手动关闭即可。
 
-不打开窗口的快速复测，在上一条命令增加 `--headless`。切换为 BC 时只将 checkpoint 改为 `bc_final.pt`。没有 checkpoint 参数仍为原有探索算法。
+无窗口运行时在上一条命令增加 `--headless`。切换为 BC 时将权重文件改为 `bc_final.pt`，输出文件改为 `interactive_bc.pkl`，以便分别保留轨迹。省略 `--highlevel-checkpoint` 及其路径时，系统采用默认启发式策略。
 
 ## 7. 产物与检查
 
@@ -197,6 +211,7 @@ $PY demo.py \
 | `highlevel_collect.py` | 多地图采集、评测用真值覆盖统计、数据及轨迹保存 |
 | `highlevel_train.py` | 严格数据审计、固定预算离线训练、保存 checkpoint |
 | `highlevel_evaluate.py` | 保留地图闭环评测与汇总 |
+| `highlevel_report.py` | 从训练日志、评测结果和轨迹生成 HTML 报告 |
 | `data/manifest.json` | 地图划分、源代码哈希、采集配置、回合及错误记录 |
 | `models/dataset_audit.json` | 实际样本数、划分、终止合同等校验结果 |
 | `models/{bc,iql}_final.pt` | 最终固定预算模型，包含特征合同与来源哈希 |
@@ -208,16 +223,16 @@ $PY demo.py \
 数据加载器检查地图划分冲突、SHA256、特征合同、候选掩码、动作索引、持续时间、`gamma^duration`、前后观察连续性及终止标记。模型文件仅加载本项目自己生成的可信 checkpoint。
 
 ```bash
-$PY -m unittest offline_rl.test_highlevel_adapter offline_rl.test_highlevel_model \
-  offline_rl.test_highlevel_data \
-  test_completion_certificate test_robot_footprint -v
+python -m unittest tests.test_highlevel_adapter tests.test_highlevel_model \
+  tests.test_highlevel_data tests.test_highlevel_hooks \
+  tests.test_completion_certificate tests.test_robot_footprint -v
 ```
 
 当前独立时序/执行测试覆盖扫描后重新开启探索的奖励归属、同一步重复事件、终点导航尾部、超时末段、失败罚分、候选一致性、未知地图输入隔离与真实到达终点。本轮第 8 节成功率来自已完成的固定测试地图实际闭环运行，不由单元测试或训练损失推断。
 
 ## 8. 本轮真实结果：2026-10-17
 
-结果目录为 `runs/hierarchical_20261017/`。下表来自已完成的 `models/dataset_audit.json`、`models/training_summary.json` 和 `evaluation/evaluation.json`，没有根据保留测试结果重新训练或挑选 checkpoint。
+原始结果可直接查看[逐回合评测记录](../results/evaluation.json)。按[复现说明](../docs/REPRODUCIBILITY.md)解开训练包后，完整目录为 `runs/hierarchical_20261017/`。下表来自其中的 `models/dataset_audit.json`、`models/training_summary.json` 和 `evaluation/evaluation.json`，没有根据保留测试结果重新训练或挑选 checkpoint。
 
 ### 数据与训练
 
@@ -264,8 +279,10 @@ $PY -m unittest offline_rl.test_highlevel_adapter offline_rl.test_highlevel_mode
 
 本轮只有一个训练随机种子和 15 张同一生成器的保留地图。结果证明这些测试回合成功，并不是任意地图的成功保证；也不能从并发评测的运行秒数推出方法计算速度具有显著优势。后续方法改动应使用新的保留测试划分，避免反复对同一测试集合调参。
 
-## 9. 后续实验限制
+## 9. 后续实验与限制
 
-本轮是架构可运行性与泛化预实验。需后续增加训练随机种子、不同迷宫生成器、传感器噪声与复杂遮挡、真实无法到达的人工目标，以及去掉重访/拓扑/Stage/集合摘要的消融实验。训练地图增多与控制结构改变同时发生，因此不能将与旧连续位移实验的差异全部归因于 IQL。
+在首轮 15 图评测之后，[泛化实验](../results/generalization/summary.csv)使用 90 张新地图，分别改变布局、尺寸和生成规则。另有三个训练种子的优势加权消融，在[原 90 图](../results/ablation/original90_summary.csv)和[独立 30 图](../results/ablation/holdout30_summary.csv)上比较完整 IQL 与单位权重 IQL。同一张图被三个训练种子复用，统计时应区分地图数和配对数。
+
+这些结果没有单独检验传感器噪声、重访特征、拓扑特征、Stage 或集合聚合方式的贡献。与早期连续位移实验相比，训练地图数量和控制结构同时变化，不能将两轮实验的差异全部归因于 IQL。
 
 目前 A* 负责已知地图上的安全路径，学习策略只选择待观察位置。即使保留地图全部成功，也不能据此声称路线全局最优、覆盖率任意地图都达到 100%，或已经证明优于原有启发式策略；这些需要同条件的路径长度、覆盖效率、成功率与多种子统计支持。

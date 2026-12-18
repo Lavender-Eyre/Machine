@@ -1,10 +1,10 @@
 # 实验复现
 
-所有命令在仓库根目录执行。先按[项目首页](../README.md)安装依赖。模型使用 CPU 训练和评测，完整回归另需可视化依赖。源码校验基于文件字节，检出时保留 LF 换行。
+所有命令在仓库根目录执行。先按[项目首页](../README.md)安装依赖。模型使用 CPU 训练和评测，完整回归另需可视化依赖。源码校验基于文件字节，请保留 [.gitattributes](../.gitattributes) 的换行设置。G3 生成器保留原始字节。
 
 ## 核对已有结果
 
-首次使用可一次解开三个包。若已解开训练包，只运行 `python scripts/restore.py generalization` 和 `python scripts/restore.py ablation`。
+首次使用可一次解开三个包。如果已按首页复算视频 03，只需将下面第一条命令换为 `python scripts/restore.py ablation`。若只解开过训练包，则分别恢复 `generalization` 与 `ablation`。已恢复所有包时跳过第一条。
 
 ```bash
 python scripts/restore.py all
@@ -19,7 +19,7 @@ python scripts/replay_map.py G3_loops_60_40011
 | [generalization.zip](../artifacts/generalization.zip) | `records/` | 15 张复现图和 90 张泛化图，四种方法的 420 份轨迹与日志 |
 | [ablation.zip](../artifacts/ablation.zip) | `records/` | 另两个种子的模型和原图评测，独立 30 图、180 回合验证与分阶段统计 |
 
-解包时校验 [SHA256SUMS](../artifacts/SHA256SUMS)。归档保留原实验的配置和校验记录，运行入口按当前仓库查找文件。仅加载可信来源的模型。
+解包时校验 [SHA256SUMS](../artifacts/SHA256SUMS)。各子目录对应关系见[归档清单](../artifacts/README.md)。归档保留原实验的配置和校验记录，运行入口按当前仓库查找文件。仅加载可信来源的模型。
 
 `check_results.py` 从轨迹中找出首次达到 90% 可达空地覆盖的位置，核对逐图 CSV、模型和地图摘要，复算 270 对与 90 对结果。运行这一项只需要 NumPy 和 Python 标准库。后两条命令会用 PyTorch 执行导航。指定地图重跑的输出分开保存在 `outputs/`，不改动归档。
 

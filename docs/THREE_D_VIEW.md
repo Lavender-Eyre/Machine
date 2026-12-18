@@ -1,8 +1,9 @@
 # 三维探索视图
 
-在原来的 WSL `antmaze` 环境、`exploration_2d` 目录中运行：
+按[项目首页](../README.md)准备 Python 环境。以下命令在仓库根目录运行。
 
 ```bash
+python -m pip install -r requirements-viewer.txt
 python demo.py
 ```
 
@@ -86,7 +87,7 @@ python demo.py --headless --seed 7 --replay-output experiment.replay.npz
 
 本轮完善视觉、信息和回放，没有加入多机器人协同或定位估计模块。材质使用本地生成的颜色贴图与原生阴影；当前 MuJoCo 原生查看器不提供完整 PBR 法线贴图和 SSAO，本实现没有将颜色纹理冒称为法线贴图或环境光遮蔽。参见 [MuJoCo 材质说明](https://mujoco.readthedocs.io/en/latest/XMLreference.html#asset-material)。
 
-项目环境已安装 MuJoCo。三维窗口需要 WSLg 或可用的 X11 显示；无图形环境可用 `--headless`，旧二维显示可用 `--view 2d`。显示接口依据 [MuJoCo 官方 Python viewer 文档](https://mujoco.readthedocs.io/en/stable/python.html#interactive-viewer) 实现。
+三维窗口需要 MuJoCo、OpenGL 与图形桌面，可使用 WSLg 或可用的 X11 显示；无图形环境可用 `--headless`，旧二维显示可用 `--view 2d`。显示接口依据 [MuJoCo 官方 Python viewer 文档](https://mujoco.readthedocs.io/en/stable/python.html#interactive-viewer) 实现。
 
 鼠标平移手势沿用 [MuJoCo 原生鼠标操作](https://mujoco.readthedocs.io/en/stable/programming/samples.html#mouse)，无需重新选终点或暂停探索。
 

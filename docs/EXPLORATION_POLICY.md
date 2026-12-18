@@ -64,10 +64,10 @@ H 显示的是栅格占用置信度；系统目前使用仿真器理想位姿，
 - `frontier.py`：观测预测、可达未知区域判别、兼容原策略的接口。
 - `exploration_tour.py`：区域选择、观测集合去重、路线排序和顺路补漏。
 - `demo.py`：默认忽略残留的结束检查，保留显式完整覆盖与终点恢复；终点不可达时默认完成主要探索后返回。
-- `test_exploration_tour.py`：安全性、未知地图隔离、终点顺序和同栅格处理测试。
-- `test_skip_residuals.py`：残留过滤、大区域入口与终点恢复测试。
-- `test_invalid_goal_exploration.py`：不可达终点不提前中断探索、显式立即返回、预算耗尽安全返回和障碍隔绝测试。
-- `exploration_tour_comparison.json`：此前相同全覆盖要求下的长度对比结果；不代表当前默认允许跳过残留的任务。
+- [test_exploration_tour.py](../tests/test_exploration_tour.py)：安全性、未知地图隔离、终点顺序和同栅格处理测试。
+- [test_skip_residuals.py](../tests/test_skip_residuals.py)：残留过滤、大区域入口与终点恢复测试。
+- [test_invalid_goal_exploration.py](../tests/test_invalid_goal_exploration.py)：不可达终点不提前中断探索、显式立即返回、预算耗尽安全返回和障碍隔绝测试。
+- 早期全覆盖比较使用的 `exploration_tour_comparison.json` 未随仓库发布。当前泛化与消融数据见[实验记录](../results/README.md)。
 
 ## 公平对比
 
