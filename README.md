@@ -115,4 +115,4 @@ MUJOCO_GL=egl MPLBACKEND=Agg python -m unittest discover -s tests -t . -v
 
 [分组统计与轨迹](results/README.md) · [训练和评测命令](docs/REPRODUCIBILITY.md) · [回归测试与验证记录](docs/VALIDATION.md)
 
-本项目验证范围为静态迷宫和已知位姿的仿真环境。真实车辆动力学、定位误差及动态障碍尚未验证。
+本项目验证范围为静态迷宫和已知位姿的仿真环境。
